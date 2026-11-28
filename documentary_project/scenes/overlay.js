@@ -14,6 +14,8 @@ function project(cam, p, W, H) {
 }
 
 function font(ctx, size, weight = 500) { ctx.font = `${weight} ${size}px Inter`; }
+// shrink the current font (keeping weight/letterSpacing) until text fits maxW; returns the size used
+function fit(ctx, text, size, weight, maxW) { font(ctx, size, weight); const w = ctx.measureText(text).width; if (w > maxW) { size *= maxW / w; font(ctx, size, weight); } return size; }
 
 function callout(ctx, L, s, cam, lt, dur, W, H, VERT, anchors) {
   const t0 = (L.at?.[0] ?? 0.08) * dur, t1 = (L.at?.[1] ?? 0.95) * dur;
@@ -25,10 +27,10 @@ function callout(ctx, L, s, cam, lt, dur, W, H, VERT, anchors) {
   if (!ap && L.len === 0) { // centred caption (no leader)
     const u0 = H / 1080, ts0 = (L.size ?? 34) * u0 * (VERT ? 1.3 : 1); const k0 = ease.out(clamp((lt - t0) / 0.7));
     ctx.save(); ctx.globalAlpha = a; ctx.textAlign = 'center'; ctx.shadowColor = 'rgba(0,0,0,0.6)'; ctx.shadowBlur = 14 * u0;
-    font(ctx, ts0, 300); ctx.letterSpacing = `${(10 - 6 * k0) * u0}px`; ctx.fillStyle = WHITE + '0.97)';
+    ctx.letterSpacing = `${(10 - 6 * k0) * u0}px`; fit(ctx, L.text.toUpperCase(), ts0, 300, W * 0.88); ctx.fillStyle = WHITE + '0.97)';
     const cy0 = VERT ? H * 0.2 : pr.y; ctx.fillText(L.text.toUpperCase(), pr.x, cy0);
     ctx.fillStyle = 'rgba(127,214,230,0.85)'; const bw0 = 120 * u0 * k0; ctx.fillRect(pr.x - bw0 / 2, cy0 + 16 * u0, bw0, 1.6 * u0);
-    if (L.sub) { font(ctx, ts0 * 0.55, 400); ctx.letterSpacing = `${1 * u0}px`; ctx.fillStyle = 'rgba(200,220,228,0.9)'; ctx.fillText(L.sub, pr.x, cy0 + 16 * u0 + ts0 * 0.85); }
+    if (L.sub) { ctx.letterSpacing = `${1 * u0}px`; fit(ctx, L.sub, ts0 * 0.55, 400, W * 0.88); ctx.fillStyle = 'rgba(200,220,228,0.9)'; ctx.fillText(L.sub, pr.x, cy0 + 16 * u0 + ts0 * 0.85); }
     ctx.restore(); return;
   }
   const u = H / 1080;
@@ -53,12 +55,17 @@ function callout(ctx, L, s, cam, lt, dur, W, H, VERT, anchors) {
   const ts = (L.size ?? 30) * u * (VERT ? 1.25 : 1);
   ctx.textAlign = side > 0 ? 'left' : 'right';
   ctx.shadowColor = 'rgba(0,0,0,0.6)'; ctx.shadowBlur = 10 * u;
-  const tx = fx + side * 12 * u;
+  let tx = fx + side * 12 * u;
   const reveal = clamp((lt - t0 - 0.25) / 0.5);
-  font(ctx, ts, 600); ctx.letterSpacing = `${1.5 * u}px`;
+  const m = W * 0.04, maxW = W * (VERT ? 0.84 : 0.5);
+  ctx.letterSpacing = `${1.5 * u}px`; const tsz = fit(ctx, L.text.toUpperCase(), ts, 600, maxW);
+  let bw = ctx.measureText(L.text.toUpperCase()).width;
+  if (L.sub) { ctx.letterSpacing = `${0.5 * u}px`; font(ctx, tsz * 0.62, 400); bw = Math.max(bw, Math.min(maxW, ctx.measureText(L.sub).width)); }
+  if (side > 0) tx = Math.min(tx, W - m - bw); else tx = Math.max(tx, m + bw);
+  ctx.letterSpacing = `${1.5 * u}px`; font(ctx, tsz, 600);
   ctx.fillStyle = WHITE + (0.96 * reveal) + ')';
   ctx.fillText(L.text.toUpperCase(), tx, fy - 10 * u);
-  if (L.sub) { font(ctx, ts * 0.62, 400); ctx.letterSpacing = `${0.5 * u}px`; ctx.fillStyle = `rgba(190,215,225,${0.85 * reveal})`; ctx.fillText(L.sub, tx, fy + ts * 0.62 + 4 * u); }
+  if (L.sub) { ctx.letterSpacing = `${0.5 * u}px`; fit(ctx, L.sub, tsz * 0.62, 400, maxW); ctx.fillStyle = `rgba(190,215,225,${0.85 * reveal})`; ctx.fillText(L.sub, tx, fy + tsz * 0.62 + 4 * u); }
   ctx.restore();
 }
 
@@ -73,8 +80,9 @@ function title(ctx, T, lt, dur, W, H, VERT) {
   const k = ease.expoOut(clamp((lt - t0) / 1.4));
   ctx.shadowColor = 'rgba(0,0,0,0.55)'; ctx.shadowBlur = 24 * u;
   if (T.kicker) { font(ctx, s * 0.3, 600); ctx.letterSpacing = `${6 * u}px`; ctx.fillStyle = ACCENT; ctx.fillText(T.kicker.toUpperCase(), cx, cy - s * 0.95); }
-  font(ctx, s, 300); ctx.letterSpacing = `${(14 - 8 * k) * u}px`; ctx.fillStyle = WHITE + '0.97)';
+  ctx.letterSpacing = `${(14 - 8 * k) * u}px`; ctx.fillStyle = WHITE + '0.97)';
   const lines = VERT && T.vlines ? T.vlines : [T.text];
+  const longest = lines.reduce((a, b) => (b.length > a.length ? b : a)); fit(ctx, longest.toUpperCase(), s, 300, W * 0.88);
   lines.forEach((ln, i) => ctx.fillText(ln.toUpperCase(), cx, cy + i * s * 1.15));
   const bw = 220 * u * k; ctx.fillStyle = 'rgba(127,214,230,0.8)'; ctx.fillRect(cx - bw / 2, cy + (lines.length - 1) * s * 1.15 + s * 0.45, bw, 2 * u);
   ctx.restore();
@@ -126,14 +134,14 @@ function chapter(ctx, shot, lt, W, H, VERT, meta) {
   const C = shot.chapter; if (!C) return;
   const a = fade(lt, 0.2, 4.2, 0.5, 0.6); if (a <= 0) return;
   const u = H / 1080;
-  const x = VERT ? W * 0.08 : W * 0.045, y = VERT ? H * 0.06 : H * 0.085;
+  const x = VERT ? W * 0.08 : W * 0.045, y = VERT ? H * 0.075 : H * 0.085;
   if (shot.note) return; // notes occupy the corner
   ctx.save(); ctx.globalAlpha = a * 0.9;
   font(ctx, 18 * u, 700); ctx.letterSpacing = `${4 * u}px`; ctx.fillStyle = ACCENT;
   ctx.fillText(String(C.n).padStart(2, '0'), x, y);
   const k = ease.out(clamp((lt - 0.2) / 0.8));
   ctx.fillStyle = 'rgba(255,255,255,0.5)'; ctx.fillRect(x + 40 * u, y - 6 * u, 46 * u * k, 1.5 * u);
-  font(ctx, 18 * u, 500); ctx.fillStyle = 'rgba(240,244,246,0.92)'; ctx.fillText(C.text.toUpperCase(), x + 100 * u, y);
+  fit(ctx, C.text.toUpperCase(), 18 * u, 500, W - x - 100 * u - W * 0.05); ctx.fillStyle = 'rgba(240,244,246,0.92)'; ctx.fillText(C.text.toUpperCase(), x + 100 * u, y);
   ctx.restore();
 }
 

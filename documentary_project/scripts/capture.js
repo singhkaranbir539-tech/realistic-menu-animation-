@@ -51,7 +51,8 @@ async function frame(page, t) {
   const { browser, page, srv, w, h, info } = await open(vertical);
   const total = Math.round(info.duration * fps);
   const nseg = Math.ceil(total / (segLen * fps));
-  const s0 = +(args[1] ?? 0), s1 = Math.min(nseg, +(args[2] ?? nseg));
+  const pos = args.filter((a, i) => !a.startsWith('--') && !(i > 0 && args[i - 1].startsWith('--')));
+  const s0 = +(pos[1] ?? 0), s1 = Math.min(nseg, +(pos[2] ?? nseg));
   for (let s = s0; s < s1; s++) {
     const file = path.join(outDir, `seg_${String(s).padStart(3, '0')}.mp4`);
     if (fs.existsSync(file)) { console.log('skip', file); continue; }
