@@ -227,3 +227,4 @@ work/
 output/*.mp4
 output/*.wav
 assets/images/*_EXCLUDED.jpg
+output/previews/
