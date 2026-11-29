@@ -1,0 +1,297 @@
+1
+00:00:01,200 --> 00:00:03,839
+Can we actually see the fourth dimension?
+
+2
+00:00:03,839 --> 00:00:08,410
+What if time could bend, stretch, or
+become something we could explore?
+
+3
+00:00:08,410 --> 00:00:10,663
+Interstellar imagined exactly that.
+
+4
+00:00:12,300 --> 00:00:15,301
+In 1915, Albert Einstein transformed
+physics.
+
+5
+00:00:15,301 --> 00:00:17,768
+Gravity was no longer simply a force.
+
+6
+00:00:17,768 --> 00:00:19,901
+Mass and energy curve spacetime,
+
+7
+00:00:19,901 --> 00:00:23,502
+changing how objects move and how clocks
+measure time.
+
+8
+00:00:24,300 --> 00:00:28,603
+We experience three dimensions of space:
+length, width and height.
+
+9
+00:00:28,603 --> 00:00:33,036
+Relativity combines them with time, into
+four-dimensional spacetime.
+
+10
+00:00:33,036 --> 00:00:35,709
+Every event has a location, and a moment.
+
+11
+00:00:36,300 --> 00:00:39,081
+In Interstellar, Earth's crops are
+failing.
+
+12
+00:00:39,081 --> 00:00:41,668
+Cooper leaves his daughter Murph behind,
+
+13
+00:00:41,668 --> 00:00:46,325
+and joins a mission to find humanity a new
+home beyond our solar system.
+
+14
+00:00:48,300 --> 00:00:50,837
+The crew finds a wormhole near Saturn.
+
+15
+00:00:50,837 --> 00:00:55,311
+In 1935, Einstein and Nathan Rosen
+described a mathematical bridge.
+
+16
+00:00:55,311 --> 00:00:58,382
+But traversable wormholes remain
+hypothetical.
+
+17
+00:00:58,382 --> 00:01:00,252
+None has ever been observed.
+
+18
+00:01:00,502 --> 00:01:05,482
+A traversable wormhole could, in theory,
+connect distant regions of spacetime.
+
+19
+00:01:05,482 --> 00:01:09,823
+The film turns this possibility into a
+shortcut across the universe,
+
+20
+00:01:09,823 --> 00:01:11,866
+far beyond any known technology.
+
+21
+00:01:12,300 --> 00:01:16,177
+Then comes Gargantua, a fictional
+supermassive black hole,
+
+22
+00:01:16,177 --> 00:01:19,386
+modeled with guidance from physicist Kip
+Thorne.
+
+23
+00:01:19,386 --> 00:01:23,530
+Its extraordinary appearance comes from
+gravity bending light.
+
+24
+00:01:24,300 --> 00:01:28,695
+The event horizon is a boundary beyond
+which light cannot escape.
+
+25
+00:01:28,695 --> 00:01:31,332
+Hot matter around it glows brilliantly,
+
+26
+00:01:31,332 --> 00:01:35,727
+while gravitational lensing creates the
+black hole's dark shadow.
+
+27
+00:01:36,300 --> 00:01:41,881
+On Miller's planet, close to Gargantua,
+every hour equals seven years far away.
+
+28
+00:01:41,881 --> 00:01:46,402
+Cooper's crew learns that their greatest
+enemy is not the ocean.
+
+29
+00:01:46,402 --> 00:01:47,179
+It is time.
+
+30
+00:01:48,300 --> 00:01:50,420
+Gravitational time dilation is real.
+
+31
+00:01:50,420 --> 00:01:54,837
+Clocks on different paths through
+spacetime record different elapsed times.
+
+32
+00:01:54,837 --> 00:01:59,666
+But the film's sixty-thousand-fold ratio
+needs a very rapidly spinning black hole.
+
+33
+00:02:00,300 --> 00:02:04,026
+In 1971, scientists flew atomic clocks
+around the Earth,
+
+34
+00:02:04,026 --> 00:02:05,889
+and measured the difference.
+
+35
+00:02:05,889 --> 00:02:09,216
+Today, GPS satellites must correct for
+relativity.
+
+36
+00:02:09,216 --> 00:02:11,678
+Time dilation is not science fiction.
+
+37
+00:02:12,300 --> 00:02:17,241
+In 2015, LIGO detected gravitational waves
+from two merging black holes.
+
+38
+00:02:17,241 --> 00:02:17,241
+
+
+39
+00:02:17,241 --> 00:02:23,692
+Ripples in spacetime itself, confirming
+another extraordinary prediction of
+
+40
+00:02:23,997 --> 00:02:23,997
+
+
+41
+00:02:23,997 --> 00:02:30,035
+In 2019, the Event Horizon Telescope
+revealed the first image of a black hole's
+
+42
+00:02:30,035 --> 00:02:33,990
+In 2022, it imaged the black hole at our
+galaxy's center.
+
+43
+00:02:33,990 --> 00:02:36,350
+Gargantua had real cosmic cousins.
+
+44
+00:02:36,600 --> 00:02:41,440
+To give Brand a chance to finish the
+mission, Cooper sacrifices himself,
+
+45
+00:02:41,440 --> 00:02:46,481
+descending toward Gargantua, into a region
+from which no signal can return.
+
+46
+00:02:48,300 --> 00:02:54,785
+A massive enough black hole might let an
+astronaut cross the horizon without being
+
+47
+00:02:54,785 --> 00:02:59,614
+But escape is impossible, and what lies
+deeper inside remains unknown.
+
+48
+00:03:00,300 --> 00:03:03,514
+Instead of destruction, Cooper finds a
+tesseract.
+
+49
+00:03:03,514 --> 00:03:06,728
+The film imagines a higher-dimensional
+structure,
+
+50
+00:03:06,728 --> 00:03:10,664
+where moments in Murph's bedroom become
+places he can reach.
+
+51
+00:03:12,300 --> 00:03:15,768
+Time is the fourth coordinate of ordinary
+spacetime.
+
+52
+00:03:15,768 --> 00:03:19,302
+A mathematical tesseract has four spatial
+dimensions.
+
+53
+00:03:19,302 --> 00:03:23,704
+The movie goes further, imagining beings
+who move through a fifth.
+
+54
+00:03:24,300 --> 00:03:28,585
+Cooper uses gravity to send quantum data
+through Murph's watch.
+
+55
+00:03:28,585 --> 00:03:31,169
+It is the emotional heart of the film.
+
+56
+00:03:31,169 --> 00:03:34,706
+But sending messages into the past remains
+unproven.
+
+57
+00:03:36,300 --> 00:03:38,637
+Murph's breakthrough saves humanity.
+
+58
+00:03:38,637 --> 00:03:42,077
+Rotating space habitats have a real
+scientific basis.
+
+59
+00:03:42,077 --> 00:03:45,323
+But the gravity breakthrough, and Cooper's
+return,
+
+60
+00:03:45,323 --> 00:03:47,725
+belong to the film's imagined future.
+
+61
+00:03:48,300 --> 00:03:49,814
+Black holes are real.
+
+62
+00:03:49,814 --> 00:03:51,400
+Time dilation is real.
+
+63
+00:03:51,400 --> 00:03:54,429
+Higher dimensions remain an open question.
+
+64
+00:03:54,429 --> 00:03:58,899
+And the universe may be stranger than
+anything we can imagine.
+

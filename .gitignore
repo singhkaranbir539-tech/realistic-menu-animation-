@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# documentary build products (large media)
+work/
+output/*.mp4
+output/*.wav
+assets/images/*_EXCLUDED.jpg
