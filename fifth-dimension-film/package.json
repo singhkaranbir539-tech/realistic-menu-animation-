@@ -1,0 +1,14 @@
+{
+  "name": "fifth-dimension-film",
+  "version": "1.0.0",
+  "private": true,
+  "description": "60-second 9:16 science documentary rendered procedurally with three.js",
+  "type": "module",
+  "scripts": {
+    "render": "node render.mjs frames 0 1800 frames",
+    "stills": "node render.mjs stills stills"
+  },
+  "dependencies": {
+    "three": "0.160.0"
+  }
+}

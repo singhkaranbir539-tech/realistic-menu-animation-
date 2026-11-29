@@ -1,0 +1,748 @@
+[
+{
+"s": -0.03,
+"e": 2.3419999999999996,
+"w": [
+[
+"Can",
+false
+],
+[
+"we",
+false
+],
+[
+"actually",
+false
+],
+[
+"see",
+false
+],
+[
+"the",
+false
+],
+[
+"fifth",
+true
+],
+[
+"dimension?",
+true
+]
+]
+},
+{
+"s": 2.3619999999999997,
+"e": 3.4679999999999995,
+"w": [
+[
+"And",
+false
+],
+[
+"if",
+false
+],
+[
+"it",
+false
+],
+[
+"exists,",
+false
+]
+]
+},
+{
+"s": 3.4879999999999995,
+"e": 5.334,
+"w": [
+[
+"why",
+false
+],
+[
+"can't",
+false
+],
+[
+"we",
+false
+],
+[
+"see",
+false
+],
+[
+"it",
+false
+],
+[
+"right",
+false
+],
+[
+"now?",
+false
+]
+]
+},
+{
+"s": 5.473,
+"e": 9.595,
+"w": [
+[
+"To",
+false
+],
+[
+"understand",
+false
+],
+[
+"that,",
+false
+],
+[
+"let's",
+false
+],
+[
+"see",
+false
+],
+[
+"how",
+false
+],
+[
+"dimensions",
+true
+],
+[
+"actually",
+false
+],
+[
+"work.",
+false
+]
+]
+},
+{
+"s": 10.04,
+"e": 12.109796964725183,
+"w": [
+[
+"A",
+false
+],
+[
+"point",
+false
+],
+[
+"has",
+false
+],
+[
+"zero",
+true
+],
+[
+"dimensions.",
+true
+]
+]
+},
+{
+"s": 12.129796964725182,
+"e": 14.153839212469235,
+"w": [
+[
+"Extend",
+false
+],
+[
+"it,",
+false
+],
+[
+"and",
+false
+],
+[
+"you",
+false
+],
+[
+"get",
+false
+],
+[
+"a",
+false
+],
+[
+"line.",
+true
+]
+]
+},
+{
+"s": 14.173839212469234,
+"e": 16.48732977850697,
+"w": [
+[
+"Add",
+false
+],
+[
+"another",
+false
+],
+[
+"direction,",
+true
+],
+[
+"a",
+false
+],
+[
+"square.",
+true
+]
+]
+},
+{
+"s": 16.50732977850697,
+"e": 20.020000000000003,
+"w": [
+[
+"Add",
+false
+],
+[
+"depth,",
+true
+],
+[
+"and",
+false
+],
+[
+"you",
+false
+],
+[
+"get",
+false
+],
+[
+"three-dimensional",
+true
+],
+[
+"space.",
+false
+]
+]
+},
+{
+"s": 20.040000000000003,
+"e": 22.11454104326729,
+"w": [
+[
+"Einstein",
+true
+],
+[
+"combined",
+false
+],
+[
+"three",
+false
+],
+[
+"dimensions",
+true
+],
+[
+"of",
+false
+],
+[
+"space",
+false
+]
+]
+},
+{
+"s": 22.13454104326729,
+"e": 24.92188030731905,
+"w": [
+[
+"with",
+false
+],
+[
+"time",
+true
+],
+[
+"into",
+false
+],
+[
+"four-dimensional",
+true
+],
+[
+"spacetime.",
+true
+]
+]
+},
+{
+"s": 24.969427820460982,
+"e": 27.2263586736757,
+"w": [
+[
+"Massive",
+false
+],
+[
+"objects",
+false
+],
+[
+"curve",
+false
+],
+[
+"this",
+false
+],
+[
+"spacetime,",
+true
+]
+]
+},
+{
+"s": 27.2463586736757,
+"e": 30.020000000000003,
+"w": [
+[
+"producing",
+false
+],
+[
+"what",
+false
+],
+[
+"we",
+false
+],
+[
+"experience",
+false
+],
+[
+"as",
+false
+],
+[
+"gravity.",
+true
+]
+]
+},
+{
+"s": 30.040000000000003,
+"e": 31.303503848777165,
+"w": [
+[
+"In",
+false
+],
+[
+"the",
+false
+],
+[
+"1920s,",
+false
+]
+]
+},
+{
+"s": 31.323503848777165,
+"e": 33.66352528500438,
+"w": [
+[
+"Kaluza",
+true
+],
+[
+"and",
+false
+],
+[
+"Klein",
+true
+],
+[
+"explored",
+false
+],
+[
+"a",
+false
+],
+[
+"fifth",
+true
+],
+[
+"dimension",
+true
+]
+]
+},
+{
+"s": 33.683525285004386,
+"e": 36.05473643184254,
+"w": [
+[
+"to",
+false
+],
+[
+"connect",
+false
+],
+[
+"gravity",
+true
+],
+[
+"and",
+false
+],
+[
+"electromagnetism.",
+true
+]
+]
+},
+{
+"s": 36.074736431842545,
+"e": 38.47997271752899,
+"w": [
+[
+"Klein",
+true
+],
+[
+"proposed",
+false
+],
+[
+"this",
+false
+],
+[
+"extra",
+true
+],
+[
+"spatial",
+false
+],
+[
+"direction",
+true
+]
+]
+},
+{
+"s": 38.49997271752899,
+"e": 40.019999999999996,
+"w": [
+[
+"could",
+false
+],
+[
+"be",
+false
+],
+[
+"curled",
+true
+],
+[
+"up.",
+false
+]
+]
+},
+{
+"s": 40.04,
+"e": 42.736999999999995,
+"w": [
+[
+"From",
+false
+],
+[
+"far",
+false
+],
+[
+"away,",
+false
+],
+[
+"a",
+false
+],
+[
+"cable",
+true
+],
+[
+"looks",
+false
+],
+[
+"like",
+false
+],
+[
+"a",
+false
+],
+[
+"line.",
+true
+]
+]
+},
+{
+"s": 42.757,
+"e": 45.12799999999999,
+"w": [
+[
+"But",
+false
+],
+[
+"an",
+false
+],
+[
+"ant",
+true
+],
+[
+"can",
+false
+],
+[
+"walk",
+false
+],
+[
+"around",
+false
+],
+[
+"its",
+false
+],
+[
+"surface.",
+true
+]
+]
+},
+{
+"s": 45.147999999999996,
+"e": 49.108,
+"w": [
+[
+"An",
+false
+],
+[
+"additional",
+true
+],
+[
+"direction",
+true
+],
+[
+"becomes",
+false
+],
+[
+"visible",
+false
+],
+[
+"when",
+false
+],
+[
+"we",
+false
+],
+[
+"zoom",
+false
+],
+[
+"in.",
+false
+]
+]
+},
+{
+"s": 50.04,
+"e": 52.098,
+"w": [
+[
+"Scientists",
+false
+],
+[
+"search",
+false
+],
+[
+"for",
+false
+],
+[
+"extra",
+true
+],
+[
+"dimensions",
+true
+]
+]
+},
+{
+"s": 52.118,
+"e": 54.965999999999994,
+"w": [
+[
+"through",
+false
+],
+[
+"particle",
+true
+],
+[
+"collisions",
+true
+],
+[
+"and",
+false
+],
+[
+"gravity",
+true
+],
+[
+"experiments.",
+true
+]
+]
+},
+{
+"s": 54.986,
+"e": 56.602999999999994,
+"w": [
+[
+"None",
+false
+],
+[
+"has",
+false
+],
+[
+"been",
+false
+],
+[
+"confirmed.",
+true
+]
+]
+},
+{
+"s": 56.623,
+"e": 57.995999999999995,
+"w": [
+[
+"Reality",
+false
+],
+[
+"could",
+false
+],
+[
+"be",
+false
+],
+[
+"bigger",
+true
+],
+[
+"than",
+false
+]
+]
+},
+{
+"s": 58.016,
+"e": 60.129,
+"w": [
+[
+"the",
+false
+],
+[
+"universe",
+false
+],
+[
+"we",
+false
+],
+[
+"can",
+false
+],
+[
+"perceive.",
+true
+]
+]
+}
+]

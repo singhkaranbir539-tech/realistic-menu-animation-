@@ -1,0 +1,20 @@
+<!doctype html><html><head><meta charset="utf-8">
+<style>
+@font-face{font-family:InterB;src:local('Inter Bold'),local('Inter-Bold');font-weight:700}
+html,body{margin:0;background:#000;width:1080px;height:1920px;overflow:hidden}
+#c{position:absolute;left:0;top:0;width:1080px;height:1920px}
+#ov{position:absolute;inset:0;font-family:'Inter','Inter Display',sans-serif;color:#fff;pointer-events:none}
+.title{position:absolute;left:60px;right:60px;top:250px;text-align:center;font-weight:800;font-size:76px;line-height:1.08;letter-spacing:1px;text-shadow:0 4px 30px rgba(0,0,0,.7),0 0 40px rgba(60,200,255,.25)}
+.title .c{color:#5fe0ff}
+.label{position:absolute;left:70px;right:70px;top:230px;text-align:center}
+.label .k{display:inline-block;font-weight:700;font-size:40px;letter-spacing:5px;color:#e8fbff;padding:14px 26px;border-top:2px solid rgba(95,224,255,.85);border-bottom:2px solid rgba(95,224,255,.35);background:linear-gradient(90deg,rgba(0,14,28,.15),rgba(0,18,34,.62),rgba(0,14,28,.15));text-shadow:0 0 18px rgba(80,210,255,.55)}
+.label .s{margin-top:16px;font-weight:600;font-size:25px;letter-spacing:3px;color:rgba(215,240,255,.95);text-shadow:0 1px 8px rgba(0,0,0,.9),0 0 3px rgba(0,0,0,.8)}
+.sub{position:absolute;left:90px;right:90px;top:1265px;text-align:center;font-weight:700;font-size:56px;line-height:1.22;text-shadow:0 3px 14px rgba(0,0,0,.95),0 0 4px rgba(0,0,0,.9)}
+.sub .h{color:#5fe0ff}
+.end{position:absolute;left:50px;right:50px;top:300px;text-align:center;font-weight:800;font-size:64px;letter-spacing:3px;text-shadow:0 0 30px rgba(80,210,255,.45)}
+.end .c{color:#5fe0ff}
+</style>
+<script type="importmap">{"imports":{"three":"./node_modules/three/build/three.module.js","three/addons/":"./node_modules/three/examples/jsm/"}}</script>
+</head><body><canvas id="c" width="1080" height="1920"></canvas>
+<div id="ov"><div id="title" class="title"></div><div id="label" class="label"></div><div id="sub" class="sub"></div><div id="end" class="end"></div></div>
+<script type="module" src="./main.js"></script></body></html>
