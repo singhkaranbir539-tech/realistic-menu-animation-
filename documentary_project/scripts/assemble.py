@@ -7,7 +7,11 @@ ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 mode = sys.argv[1]
 out = f"{ROOT}/output"; os.makedirs(out, exist_ok=True)
 DUR = json.load(open(f"{ROOT}/storyboard/shots.json"))["duration"]
-def run(c): print(" ".join(c[:6]), "..."); subprocess.run(c, check=True)
+def run(c):
+    """resumable: skip finished outputs, encode to a .part file and rename when complete"""
+    dst = c[-1]
+    if dst.startswith(f"{ROOT}/output/") and os.path.exists(dst): print("skip", os.path.basename(dst)); return
+    tmp = dst[:-4] + ".part.mp4"; print(os.path.basename(dst), "..."); subprocess.run(c[:-1] + [tmp], check=True); os.replace(tmp, dst)
 segs = sorted(glob.glob(f"{ROOT}/renders/{mode}/seg_[0-9][0-9][0-9].mp4"))
 lst = f"{ROOT}/renders/{mode}/concat.txt"
 open(lst, "w").write("".join(f"file '{s}'\n" for s in segs))
@@ -26,7 +30,7 @@ if mode == "h":
     run(["ffmpeg", "-y", "-v", "error", "-i", video, "-i", AUD, "-map", "0:v", "-map", "1:a", "-vf",
          f"scale=3840:2160:flags=lanczos,unsharp=5:5:0.35:5:5:0.0,ass={ass}:fontsdir={fontdir}:original_size=1920x1080", *ENC, "-crf", "18", f"{out}/muscle_growth_documentary_4K_UPSCALED_subtitled_master.mp4"])
     run(["ffmpeg", "-y", "-v", "error", "-i", video, "-i", AUD, "-map", "0:v", "-map", "1:a", "-vf",
-         "scale=3840:2160:flags=lanczos,unsharp=5:5:0.35:5:5:0.0", *ENC, "-crf", "18", f"{out}/muscle_growth_documentary_4K_UPSCALED_clean_master.mp4"])
+         "scale=3840:2160:flags=lanczos,unsharp=5:5:0.35:5:5:0.0", *ENC, "-preset", "medium", "-crf", "18", f"{out}/muscle_growth_documentary_4K_UPSCALED_clean_master.mp4"])
     # size-capped copies small enough for the git repository (<95 MB)
     for kind, vf in (("clean", None), ("subtitled", f"ass={ass}:fontsdir={fontdir}")):
         c = ["ffmpeg", "-y", "-v", "error", "-i", video, "-i", AUD, "-map", "0:v", "-map", "1:a"] + (["-vf", vf] if vf else []) + ENC
