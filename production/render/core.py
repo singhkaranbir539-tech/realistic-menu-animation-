@@ -8,6 +8,7 @@ WORK = f"{ROOT}/work"
 ASSETS = f"{ROOT}/assets/images"
 FONT_DIR = "/usr/share/fonts/opentype/inter"
 F32 = np.float32
+NO_TEXT = bool(os.environ.get("NO_TEXT"))   # clean plates (e.g. for the Short, which gets its own captions)
 
 
 def font_path(weight="Regular", display=False):
@@ -252,7 +253,7 @@ def _text_img(text, px, weight, tracking, display):
 def draw_text(frame, ctx, text, x, y, px, color=(0.92, 0.91, 0.88), alpha=1.0, weight="Regular",
               tracking=0.0, anchor="c", display=False, shadow=True, max_w=None):
     """x,y in pixels; anchor 'c' centre, 'l' left-centre, 'r' right-centre."""
-    if alpha <= 0.003 or not text:
+    if alpha <= 0.003 or not text or NO_TEXT:
         return frame
     px = int(px)
     a = _text_img(text, px, weight, tracking, display)
@@ -285,6 +286,8 @@ WHITE = (0.93, 0.92, 0.89)
 
 def title_card(frame, ctx, t, text, t0=0.9, t1=10.8, sub=None, y=None, px=None):
     """Main overlay title: soft white, tracked caps, gentle rise + fade."""
+    if NO_TEXT:
+        return frame
     a = fade_window(t, t0, t1, 0.9, 0.8)
     if a <= 0:
         return frame
@@ -317,7 +320,7 @@ def title_card(frame, ctx, t, text, t0=0.9, t1=10.8, sub=None, y=None, px=None):
 
 def tag(frame, ctx, t, label, t0=0.5, t1=11.4):
     """Small category chip in the top-left safe area."""
-    if not label:
+    if not label or NO_TEXT:
         return frame
     a = fade_window(t, t0, t1, 0.7, 0.6) * 0.92
     s = ctx.s
