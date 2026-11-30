@@ -198,7 +198,9 @@ def edit():
         if t < 3.7:
             d = ImageDraw.Draw(pil)
             a = min(1, t / 0.15)
-            d.text((W / 2, H * 0.205), "1 HOUR = 7 YEARS?", font=font(118), fill=(255, 198, 60, int(255 * a)), stroke_width=11,
+            d.text((W / 2, H * 0.185), "1 HOUR", font=font(150), fill=(255, 255, 255, int(255 * a)), stroke_width=12,
+                   stroke_fill=(0, 0, 0), anchor="mm")
+            d.text((W / 2, H * 0.265), "= 7 YEARS?", font=font(130), fill=(255, 198, 60, int(255 * a)), stroke_width=12,
                    stroke_fill=(0, 0, 0), anchor="mm")
         for (c0, c1, g) in caps:
             if c0 <= t < c1:
@@ -323,11 +325,12 @@ def audio(rows, shots, total):
     mix[-int(0.4 * SR):] *= np.linspace(1, 0, int(0.4 * SR))[:, None]
     raw = f"{WORK}/short_raw.wav"
     sf.write(raw, mix / np.max(np.abs(mix)) * 0.7, SR, subtype="FLOAT")
-    pp = subprocess.run(["ffmpeg", "-hide_banner", "-i", raw, "-af", "loudnorm=I=-14:TP=-1.5:LRA=9:print_format=json", "-f", "null", "-"],
+    pp = subprocess.run(["ffmpeg", "-hide_banner", "-i", raw, "-af", "loudnorm=I=-14:TP=-2.5:LRA=9:print_format=json", "-f", "null", "-"],
                         capture_output=True, text=True)
     js = json.loads(pp.stderr[pp.stderr.rindex("{"): pp.stderr.rindex("}") + 1])
-    af = (f"loudnorm=I=-14:TP=-1.5:LRA=9:measured_I={js['input_i']}:measured_TP={js['input_tp']}:measured_LRA={js['input_lra']}:"
-          f"measured_thresh={js['input_thresh']}:offset={js['target_offset']}:linear=true,aresample=48000")
+    af = (f"loudnorm=I=-14:TP=-2.5:LRA=9:measured_I={js['input_i']}:measured_TP={js['input_tp']}:measured_LRA={js['input_lra']}:"
+          f"measured_thresh={js['input_thresh']}:offset={js['target_offset']}:linear=true,aresample=192000,"
+          "alimiter=limit=0.70:attack=1:release=60:level=disabled,aresample=48000")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", raw, "-af", af, "-ar", "48000", "-c:a", "pcm_s24le", f"{WORK}/short_mix.wav"], check=True)
 
 
