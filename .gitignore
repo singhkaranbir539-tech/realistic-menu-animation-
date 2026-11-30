@@ -228,3 +228,4 @@ output/*.mp4
 output/*.wav
 assets/images/*_EXCLUDED.jpg
 output/previews/
+output/*_web.mp4

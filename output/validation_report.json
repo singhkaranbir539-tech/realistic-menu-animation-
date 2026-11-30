@@ -1,0 +1,90 @@
+{
+ "Interstellar_Documentary_4K_16x9.mp4": {
+  "exists": true,
+  "size_mb": 1004.7,
+  "codec": "h264",
+  "width": 3840,
+  "height": 2160,
+  "resolution_ok": true,
+  "fps": "30/1",
+  "frames": 7200,
+  "duration": 240.0,
+  "audio": "aac 48000 Hz 2ch",
+  "subtitle_tracks": 1,
+  "black_segments": [
+   [
+    0.0,
+    0.766667
+   ]
+  ],
+  "unexpected_black": []
+ },
+ "Interstellar_Documentary_4K_9x16.mp4": {
+  "exists": true,
+  "size_mb": 1021.4,
+  "codec": "h264",
+  "width": 2160,
+  "height": 3840,
+  "resolution_ok": true,
+  "fps": "30/1",
+  "frames": 7200,
+  "duration": 240.0,
+  "audio": "aac 48000 Hz 2ch",
+  "subtitle_tracks": 1,
+  "black_segments": [
+   [
+    0.0,
+    0.666667
+   ]
+  ],
+  "unexpected_black": []
+ },
+ "Interstellar_Documentary_1080p_16x9.mp4": {
+  "exists": true,
+  "size_mb": 348.3,
+  "codec": "h264",
+  "width": 1920,
+  "height": 1080,
+  "resolution_ok": true,
+  "fps": "30/1",
+  "frames": 7200,
+  "duration": 240.0,
+  "audio": "aac 48000 Hz 2ch",
+  "subtitle_tracks": 1,
+  "black_segments": [
+   [
+    0.0,
+    0.733333
+   ]
+  ],
+  "unexpected_black": []
+ },
+ "Interstellar_Documentary_1080p_9x16.mp4": {
+  "exists": true,
+  "size_mb": 352.5,
+  "codec": "h264",
+  "width": 1080,
+  "height": 1920,
+  "resolution_ok": true,
+  "fps": "30/1",
+  "frames": 7200,
+  "duration": 240.0,
+  "audio": "aac 48000 Hz 2ch",
+  "subtitle_tracks": 1,
+  "black_segments": [
+   [
+    0.0,
+    0.633333
+   ]
+  ],
+  "unexpected_black": []
+ },
+ "subtitles": {
+  "cues": 64,
+  "max_line_chars": 42
+ },
+ "audio_mix": {
+  "integrated_lufs": -14.27,
+  "true_peak_dbtp": -1.46
+ }
+}
