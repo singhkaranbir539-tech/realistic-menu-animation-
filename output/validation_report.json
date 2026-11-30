@@ -1,7 +1,7 @@
 {
  "Interstellar_Documentary_4K_16x9.mp4": {
   "exists": true,
-  "size_mb": 1004.7,
+  "size_mb": 431.3,
   "codec": "h264",
   "width": 3840,
   "height": 2160,
@@ -21,7 +21,7 @@
  },
  "Interstellar_Documentary_4K_9x16.mp4": {
   "exists": true,
-  "size_mb": 1021.4,
+  "size_mb": 430.1,
   "codec": "h264",
   "width": 2160,
   "height": 3840,
