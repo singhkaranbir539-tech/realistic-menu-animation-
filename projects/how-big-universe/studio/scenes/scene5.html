@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="assets/gsap.min.js"></script>
+<script src="assets/kit.js"></script>
+<link rel="stylesheet" href="assets/kit.css" />
+</head>
+<body>
+<div id="root" data-composition-id="s5" data-start="0" data-duration="10" data-width="1080" data-height="1920">
+  <div class="frame clip" data-start="0" data-duration="10">
+    <div class="grade">
+      <div id="cam" style="width:2400px;height:3200px">
+        <img class="bgpaper" src="assets/bg_paper.png" style="left:-500px;top:-600px;width:3400px;height:4400px" />
+        <!-- the universe beyond: galaxy pages, hidden under dark flaps -->
+        <div id="pages" style="position:absolute;left:0;top:0"></div>
+        <div id="flaps" style="position:absolute;left:0;top:0"></div>
+        <!-- spotlight: only our bubble is lit -->
+        <div class="pin" id="spot" style="left:-800px;top:-800px;width:4000px;height:4800px;background:radial-gradient(circle at 2000px 2400px,rgba(10,8,30,0) 470px,rgba(10,8,30,.78) 600px,rgba(10,8,30,.88) 1400px)"></div>
+        <div class="pin shadow-lg" id="bubble" style="left:730px;top:1130px;width:940px;height:940px"><div class="boil"><img src="assets/bubble.png" /></div></div>
+        <div id="gals" style="position:absolute;left:0;top:0"></div>
+        <div class="pin" style="left:1150px;top:1550px;width:100px;height:100px;border-radius:50%;background:radial-gradient(circle,rgba(255,240,170,1) 0,rgba(255,200,80,.9) 18%,rgba(255,170,60,0) 70%)"></div>
+        <div class="pin shadow" style="left:1177px;top:1577px;width:46px;height:46px"><img src="assets/earth.png" /></div>
+        <svg class="ink" style="left:0;top:0" width="2400" height="3200"><circle id="rim" cx="1200" cy="1600" r="492" stroke="#ff5a45" stroke-width="16" /></svg>
+        <div class="tm-wrap" id="tm" style="left:1200px;top:1540px;width:0px"><img src="assets/tape_measure.png" /></div>
+      </div>
+    </div>
+    <div class="overlay leak"></div>
+    <div class="overlay vignette"></div>
+    <img class="overlay grain" src="assets/grain_0.png" />
+    <img class="overlay grain" src="assets/grain_1.png" />
+    <img class="overlay grain" src="assets/grain_2.png" />
+  </div>
+</div>
+<script>
+  (function () {
+    const r = K.rng(505);
+    // galaxies inside the bubble (already there, as at the end of scene 4)
+    const gb = document.getElementById("gals");
+    for (let i = 0; i < 200; i++) {
+      const a = r() * Math.PI * 2, d = Math.sqrt(r()) * 400, s = 26 + Math.pow(r(), 2) * 52;
+      const el = document.createElement("img");
+      el.src = "assets/mini_galaxy_" + Math.floor(r() * 6) + ".png";
+      el.style.cssText = "position:absolute;width:" + s + "px;height:" + s + "px;left:" + (1200 + Math.cos(a) * d - s / 2) + "px;top:" + (1600 + Math.sin(a) * d - s / 2) + "px;transform:rotate(" + Math.floor((r() - 0.5) * 60) + "deg)";
+      gb.appendChild(el);
+    }
+    // pages of more universe all around, each with a dark flap on top
+    const spots = [[150, 250], [900, -120], [1650, 230], [-120, 1230], [1820, 1200], [140, 2250], [900, 2580], [1650, 2230]];
+    const pg = document.getElementById("pages"), fl = document.getElementById("flaps");
+    spots.forEach(function (p, i) {
+      const rot = Math.floor((r() - 0.5) * 14);
+      const page = document.createElement("div");
+      page.className = "pin shadow";
+      page.style.cssText = "left:" + p[0] + "px;top:" + p[1] + "px;width:700px;height:900px;transform:rotate(" + rot + "deg)";
+      page.innerHTML = '<img src="assets/universe_page.png" />';
+      pg.appendChild(page);
+      const flap = document.createElement("div");
+      flap.className = "pin shadow-lg flap";
+      flap.style.cssText = "left:" + (p[0] - 30) + "px;top:" + (p[1] - 30) + "px;width:760px;height:960px;transform-origin:50% 0%;filter:brightness(.42) saturate(.7)";
+      flap.dataset.rot = rot;
+      flap.innerHTML = '<img src="assets/sheet_navy.png" />';
+      fl.appendChild(flap);
+    });
+  })();
+  const tl = gsap.timeline({ paused: true });
+  const cam = "#cam";
+  tl.set(cam, K.cam(1200, 1600, 1.45), 0);
+  K.blurIn(tl, cam, 0);
+  document.querySelectorAll(".flap").forEach(function (f) { tl.set(f, { rotation: +f.dataset.rot }, 0); });
+  // "only marks how far light has had time to reach us": draw the rim, measure to it
+  tl.to(cam, Object.assign(K.cam(1200, 1600, 1.0), { duration: 2.6, ease: "power2.inOut" }), 0.1);
+  K.draw(tl, document.getElementById("rim"), 0.6, 1.1);
+  tl.to("#tm", { width: 480, duration: 1.2, ease: "power2.out" }, 1.4);
+  // pause at the edge... then the tape keeps going
+  tl.to("#tm", { width: 2400, duration: 2.6, ease: "power2.in" }, 3.6);
+  // "the universe itself keeps going, far beyond it": flaps peel back, light spills out
+  tl.to(cam, Object.assign(K.cam(1200, 1600, 0.58), { duration: 4.2, ease: "power2.inOut" }), 3.8);
+  const order = [4, 1, 6, 3, 0, 7, 2, 5];
+  const flaps = document.querySelectorAll(".flap");
+  order.forEach(function (k, i) {
+    const t = 4.6 + i * 0.42;
+    tl.to(flaps[k], { scaleY: 0.02, rotation: "+=" + (i % 2 ? 8 : -8), duration: 0.55, ease: "power3.in" }, t);
+    tl.to(flaps[k], { opacity: 0, duration: 0.1 }, t + 0.5);
+  });
+  tl.to("#spot", { opacity: 0.2, duration: 3.2, ease: "power1.inOut" }, 4.8);
+  // push through the rim, out of the shot
+  tl.to(cam, Object.assign(K.cam(1750, 1600, 1.4), { duration: 0.7, ease: "power3.in" }), 9.3);
+  K.blurOut(tl, cam, 9.5, 0.5);
+  K.boil(tl, ".boil", { seed: 5 });
+  K.finish("s5", tl, 10);
+</script>
+</body>
+</html>

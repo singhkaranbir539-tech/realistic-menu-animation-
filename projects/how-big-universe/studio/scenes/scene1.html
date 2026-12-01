@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="assets/gsap.min.js"></script>
+<script src="assets/kit.js"></script>
+<link rel="stylesheet" href="assets/kit.css" />
+</head>
+<body>
+<div id="root" data-composition-id="s1" data-start="0" data-duration="10" data-width="1080" data-height="1920">
+  <div class="frame clip" data-start="0" data-duration="10">
+    <div class="grade">
+      <div id="cam" style="width:1080px;height:3000px">
+        <img class="bgpaper" src="assets/bg_paper.png" style="left:-460px;top:-900px;width:2000px;height:3900px" />
+        <!-- night sky sheet -->
+        <div class="pin shadow-lg" id="sky" style="left:50px;top:110px;width:980px;height:1300px;transform:rotate(-2deg)"><div class="boil"><img src="assets/sheet_navy.png" /></div></div>
+        <div class="pin shadow" id="stars" style="left:600px;top:840px;width:380px;height:500px;transform:rotate(5deg)"><div class="boil"><img src="assets/starfield.png" /></div></div>
+        <!-- distant galaxy with its marker circle -->
+        <div class="pin" id="gal" style="left:250px;top:230px;width:580px;height:580px">
+          <div class="pin" id="burst" style="left:-160px;top:-160px;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,rgba(255,226,120,.85),rgba(255,180,60,0) 62%);opacity:0"></div>
+          <div class="pin shadow" style="left:0;top:0;width:580px;height:580px;transform:rotate(-4deg)"><div class="boil"><img src="assets/galaxy_a.png" /></div></div>
+          <img class="tape" src="assets/tape_strip.png" style="left:-30px;top:-10px;transform:rotate(-38deg)" />
+          <img class="tape" src="assets/tape_strip.png" style="left:470px;top:520px;transform:rotate(-30deg)" />
+          <svg class="ink" style="left:0;top:0" width="580" height="580"><path id="ring" stroke="#ff5a45" stroke-width="16" d="M 300 -18 C 520 -30 640 150 610 330 C 585 520 380 640 210 600 C 40 560 -50 400 -20 230 C 10 70 160 -5 330 -10 C 420 -12 470 10 500 30" /></svg>
+        </div>
+        <!-- Earth and its coral patch -->
+        <div class="pin shadow-lg" id="coral" style="left:560px;top:2230px;width:460px;height:380px;transform:rotate(8deg)"><div class="boil"><img src="assets/sheet_coral.png" /></div></div>
+        <div class="pin shadow-lg" id="earth" style="left:330px;top:2440px;width:420px;height:420px"><div class="boil"><img src="assets/earth.png" /></div></div>
+        <!-- tape measure shooting up from Earth -->
+        <div class="tmv-wrap" id="tm" style="left:480px;top:2500px;height:0px"><img src="assets/tape_measure_v.png" /></div>
+        <!-- arrow beside the tape -->
+        <svg class="ink" style="left:0;top:0" width="1080" height="3000"><path id="arrow" stroke="#1b1b1b" stroke-width="13" d="M 700 2330 C 720 2000 680 1700 715 1400 C 740 1150 700 950 720 760" /><path id="head" stroke="#1b1b1b" stroke-width="13" d="M 670 830 L 722 752 L 772 826" /></svg>
+      </div>
+    </div>
+    <div class="overlay leak"></div>
+    <div class="overlay vignette"></div>
+    <img class="overlay grain" src="assets/grain_0.png" />
+    <img class="overlay grain" src="assets/grain_1.png" />
+    <img class="overlay grain" src="assets/grain_2.png" />
+  </div>
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  const cam = "#cam";
+  tl.set(cam, K.cam(540, 2150, 1.05), 0);
+  K.blurIn(tl, cam, 0);
+  K.pop(tl, "#earth", 0.1, { d: 0.45 });
+  K.pop(tl, "#coral", 0.3, { rot: 8 });
+  // tape fires upward while camera rides it
+  tl.to("#tm", { height: 1450, top: 1050, duration: 1.9, ease: "power3.out" }, 0.75);
+  tl.to(cam, Object.assign(K.cam(540, 1450, 0.92), { duration: 2.2, ease: "power2.inOut" }), 0.7);
+  K.pop(tl, "#sky", 0.9, { rot: -2, from: 0.6, ease: "back.out(1.4)" });
+  K.pop(tl, "#stars", 1.1, { rot: 5 });
+  K.pop(tl, "#gal", 1.4, { d: 0.5 });
+  // "13.8 billion years old": circle the galaxy
+  K.draw(tl, document.getElementById("ring"), 2.7, 0.65);
+  // "so how can we see things 46 billion light-years away?": galaxy recedes, tape chases it
+  tl.to("#gal", { y: -150, scale: 0.55, duration: 3.0, ease: "power2.inOut" }, 3.8);
+  tl.to("#tm", { height: 2050, top: 450, duration: 3.0, ease: "power2.inOut" }, 3.8);
+  tl.to(cam, Object.assign(K.cam(540, 1250, 0.66), { duration: 3.0, ease: "power2.inOut" }), 3.7);
+  K.draw(tl, document.getElementById("arrow"), 4.3, 1.5);
+  K.draw(tl, document.getElementById("head"), 5.8, 0.25, "power1.out");
+  tl.fromTo("#burst", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1.1, duration: 0.5, ease: "back.out(2)" }, 6.4);
+  tl.to("#burst", { opacity: 0.55, scale: 1, duration: 1.2, ease: "sine.inOut" }, 6.9);
+  // slow push toward the far galaxy, then whip upward out of the shot
+  tl.to(cam, Object.assign(K.cam(540, 560, 0.95), { duration: 2.6, ease: "power1.inOut" }), 6.8);
+  tl.to(cam, { y: "+=1400", duration: 0.6, ease: "power3.in" }, 9.4);
+  K.blurOut(tl, cam, 9.5, 0.5);
+  K.boil(tl, ".boil", { seed: 1 });
+  K.finish("s1", tl, 10);
+</script>
+</body>
+</html>

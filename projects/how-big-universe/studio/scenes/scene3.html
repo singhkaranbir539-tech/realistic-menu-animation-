@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="assets/gsap.min.js"></script>
+<script src="assets/kit.js"></script>
+<link rel="stylesheet" href="assets/kit.css" />
+</head>
+<body>
+<div id="root" data-composition-id="s3" data-start="0" data-duration="10" data-width="1080" data-height="1920">
+  <div class="frame clip" data-start="0" data-duration="10">
+    <div class="grade">
+      <div id="cam" style="width:1080px;height:1920px">
+        <img class="bgpaper" src="assets/bg_paper.png" style="left:-900px;top:-1300px;width:2900px;height:4500px" />
+        <!-- the fabric of space -->
+        <div class="pin shadow-lg" id="grid" style="left:-110px;top:50px;width:1300px;height:1700px"><img src="assets/space_grid.png" /></div>
+        <!-- galaxies pinned to the fabric -->
+        <div class="pin shadow" id="g1" style="left:250px;top:300px;width:300px;height:300px;transform:rotate(-6deg)"><div class="boil"><img src="assets/galaxy_b.png" /></div></div>
+        <div class="pin shadow" id="g2" style="left:540px;top:380px;width:280px;height:280px;transform:rotate(5deg)"><div class="boil"><img src="assets/nebula_b.png" /></div></div>
+        <div class="pin shadow" id="g3" style="left:280px;top:640px;width:240px;height:240px;transform:rotate(4deg)"><div class="boil"><img src="assets/galaxy_c.png" /></div></div>
+        <div class="pin shadow" id="g4" style="left:560px;top:690px;width:300px;height:300px;transform:rotate(-3deg)"><div class="boil"><img src="assets/galaxy_a.png" /></div></div>
+        <svg class="ink" style="left:0;top:0" width="1080" height="1920">
+          <path id="a1" stroke="#ff5a45" stroke-width="14" d="M 540 640 L 260 300 M 260 300 L 330 310 M 260 300 L 268 370" />
+          <path id="a2" stroke="#ff5a45" stroke-width="14" d="M 540 640 L 840 300 M 840 300 L 770 306 M 840 300 L 836 370" />
+          <path id="a3" stroke="#ff5a45" stroke-width="14" d="M 540 640 L 250 1000 M 250 1000 L 262 930 M 250 1000 L 320 992" />
+          <path id="a4" stroke="#ff5a45" stroke-width="14" d="M 540 640 L 850 1000 M 850 1000 L 780 994 M 850 1000 L 840 930" />
+        </svg>
+        <!-- the road the light travels -->
+        <div class="pin shadow-lg" id="coral" style="left:-40px;top:1310px;width:1160px;height:420px;transform:rotate(-1.5deg)"><div class="boil"><img src="assets/sheet_coral.png" /></div></div>
+        <div class="tm-wrap" id="tm" style="left:130px;top:1460px;width:0px"><img src="assets/tape_measure.png" /></div>
+        <div class="pin shadow" id="far" style="left:20px;top:1430px;width:180px;height:180px"><div class="boil"><img src="assets/mini_galaxy_1.png" /></div></div>
+        <div class="pin shadow-lg" id="earth" style="left:1000px;top:1420px;width:200px;height:200px"><div class="boil"><img src="assets/earth.png" /></div></div>
+        <div class="pin" id="beam" style="filter:drop-shadow(0 0 26px rgba(255,110,40,1)) drop-shadow(0 0 50px rgba(255,150,40,.9));left:105px;top:1520px;width:70px;height:480px;transform-origin:50% 0%"><img src="assets/beam.png" style="transform:scaleY(-1)" /></div>
+      </div>
+    </div>
+    <div class="overlay leak"></div>
+    <div class="overlay vignette"></div>
+    <img class="overlay grain" src="assets/grain_0.png" />
+    <img class="overlay grain" src="assets/grain_1.png" />
+    <img class="overlay grain" src="assets/grain_2.png" />
+  </div>
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  const cam = "#cam";
+  tl.set(cam, K.cam(540, 700, 1.15), 0);
+  K.blurIn(tl, cam, 0);
+  // "space itself stretches": the dotted fabric swells, galaxies drift apart
+  tl.fromTo("#grid", { scale: 0.62 }, { scale: 1.0, duration: 3.2, ease: "power2.inOut", transformOrigin: "50% 34%" }, 0.3);
+  const off = { "#g1": [-220, -200], "#g2": [200, -170], "#g3": [-230, 180], "#g4": [220, 200] };
+  Object.keys(off).forEach(function (k) {
+    tl.to(k, { x: off[k][0], y: off[k][1], duration: 3.2, ease: "power2.inOut" }, 0.3);
+  });
+  ["a1", "a2", "a3", "a4"].forEach(function (id, i) { K.draw(tl, document.getElementById(id), 1.2 + i * 0.18, 0.55); });
+  tl.to("svg.ink", { scale: 1.25, transformOrigin: "540px 640px", duration: 2.4, ease: "power2.inOut" }, 1.4);
+  // "while the light traveled toward us": camera drops to the road
+  tl.to(cam, Object.assign(K.cam(540, 1250, 0.9), { duration: 1.2, ease: "power2.inOut" }), 3.4);
+  K.pop(tl, "#coral", 3.4, { rot: -1.5, from: 0.5, ease: "back.out(1.5)" });
+  tl.to("#tm", { width: 860, duration: 0.7, ease: "power3.out" }, 3.7);
+  tl.set("#earth", { x: -1000 + 860 + 130 - 100 }, 0);
+  K.pop(tl, "#far", 3.6);
+  K.pop(tl, "#earth", 4.2);
+  tl.set("#beam", { rotation: 90, x: 0, opacity: 0 }, 0);
+  tl.to("#beam", { opacity: 1, duration: 0.2 }, 4.4);
+  // "the road beneath it kept growing longer": tape stretches, Earth recedes, beam crawls
+  tl.to("#tm", { scaleX: 1.9, duration: 4.0, ease: "power1.inOut" }, 4.6);
+  tl.to("#coral", { scaleX: 1.75, x: 470, duration: 4.0, ease: "power1.inOut" }, 4.6);
+  tl.to("#earth", { x: -1000 + 130 + 860 * 1.9 - 100, duration: 4.0, ease: "power1.inOut" }, 4.6);
+  tl.to("#beam", { x: 940, duration: 4.4, ease: "none" }, 4.4);
+  tl.to(cam, Object.assign(K.cam(900, 1460, 0.6), { duration: 4.0, ease: "power1.inOut" }), 4.6);
+  tl.to(cam, { x: "-=900", rotation: -5, duration: 0.6, ease: "power3.in" }, 9.4);
+  K.blurOut(tl, cam, 9.5, 0.5);
+  K.boil(tl, ".boil", { seed: 3 });
+  K.finish("s3", tl, 10);
+</script>
+</body>
+</html>

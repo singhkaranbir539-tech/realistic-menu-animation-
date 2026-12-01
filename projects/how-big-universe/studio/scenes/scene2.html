@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="assets/gsap.min.js"></script>
+<script src="assets/kit.js"></script>
+<link rel="stylesheet" href="assets/kit.css" />
+</head>
+<body>
+<div id="root" data-composition-id="s2" data-start="0" data-duration="10" data-width="1080" data-height="1920">
+  <div class="frame clip" data-start="0" data-duration="10">
+    <div class="grade">
+      <div id="cam" style="width:1080px;height:1920px">
+        <img class="bgpaper" src="assets/bg_paper.png" style="left:-700px;top:-1100px;width:2500px;height:4100px" />
+        <!-- the night track the light races up -->
+        <div class="pin shadow-lg" id="track" style="left:150px;top:-160px;width:780px;height:2240px;transform:rotate(1.5deg)"><div class="boil"><img src="assets/sheet_navy.png" /></div></div>
+        <div class="pin shadow" style="left:560px;top:120px;width:330px;height:430px;transform:rotate(-6deg)"><div class="boil"><img src="assets/starfield.png" /></div></div>
+        <div class="pin shadow" style="left:170px;top:1180px;width:300px;height:390px;transform:rotate(5deg)"><div class="boil"><img src="assets/starfield.png" /></div></div>
+        <!-- the rocket that falls behind -->
+        <div class="pin shadow-lg" id="rocket" style="left:640px;top:1300px;width:200px;height:373px;transform:rotate(4deg)"><div class="boil"><img src="assets/rocket.png" /></div></div>
+        <!-- light beams (head pointing up) -->
+        <div class="pin" id="beam1" style="filter:drop-shadow(0 0 26px rgba(255,214,70,.95)) drop-shadow(0 0 60px rgba(255,170,40,.8));left:420px;top:2000px;width:176px;height:1200px"><img src="assets/beam.png" style="transform:scaleY(-1)" /></div>
+        <div class="pin" id="beam2" style="filter:drop-shadow(0 0 26px rgba(255,214,70,.95)) drop-shadow(0 0 60px rgba(255,170,40,.8));left:420px;top:2000px;width:176px;height:1200px"><img src="assets/beam.png" style="transform:scaleY(-1)" /></div>
+        <!-- the speed-limit barrier, in two halves that will split -->
+        <div class="pin shadow-lg" id="barL" style="left:40px;top:760px;width:1000px;height:300px;clip-path:inset(0 50% 0 0)"><img src="assets/sheet_coral.png" /></div>
+        <div class="pin shadow-lg" id="barR" style="left:40px;top:760px;width:1000px;height:300px;clip-path:inset(0 0 0 50%)"><img src="assets/sheet_coral.png" /></div>
+        <img class="tape" id="bt1" src="assets/tape_strip.png" style="position:absolute;left:20px;top:770px;transform:rotate(-30deg)" />
+        <img class="tape" id="bt2" src="assets/tape_strip.png" style="position:absolute;left:910px;top:1010px;transform:rotate(-28deg)" />
+        <!-- the tape measure: "our idea of distance" -->
+        <div class="tm-wrap" id="tm" style="left:60px;top:1460px;width:0px"><img src="assets/tape_measure.png" /></div>
+        <svg class="ink" style="left:0;top:0" width="1080" height="1920">
+          <path id="x1" stroke="#1b1b1b" stroke-width="18" d="M 170 1330 C 400 1460 640 1560 930 1720" />
+          <path id="x2" stroke="#1b1b1b" stroke-width="18" d="M 920 1320 C 700 1450 420 1600 150 1730" />
+          <path id="speed1" stroke="#ff5a45" stroke-width="12" d="M 860 1180 L 860 1020" />
+          <path id="speed2" stroke="#ff5a45" stroke-width="12" d="M 900 1210 L 900 1080" />
+        </svg>
+      </div>
+    </div>
+    <div class="overlay leak"></div>
+    <div class="overlay vignette"></div>
+    <img class="overlay grain" src="assets/grain_0.png" />
+    <img class="overlay grain" src="assets/grain_1.png" />
+    <img class="overlay grain" src="assets/grain_2.png" />
+  </div>
+</div>
+<script>
+  const tl = gsap.timeline({ paused: true });
+  const cam = "#cam";
+  tl.set(cam, K.cam(540, 1100, 1.12), 0);
+  K.blurIn(tl, cam, 0);
+  tl.to(cam, Object.assign(K.cam(540, 980, 1.0), { duration: 2.0, ease: "power2.out" }), 0);
+  // "Nothing outruns light": beam overtakes the rocket
+  tl.fromTo("#rocket", { y: 500 }, { y: -350, duration: 2.2, ease: "power1.inOut" }, 0);
+  K.draw(tl, document.getElementById("speed1"), 0.3, 0.3);
+  K.draw(tl, document.getElementById("speed2"), 0.4, 0.3);
+  tl.fromTo("#beam1", { y: 0 }, { y: -3400, duration: 1.3, ease: "power2.in" }, 0.25);
+  tl.to("#rocket", { rotation: 12, duration: 0.3, ease: "power2.out" }, 1.0);
+  tl.to("#rocket", { rotation: 4, duration: 0.6, ease: "sine.inOut" }, 1.3);
+  // "the universe broke its own speed limit": barrier slams in, beam hits, barrier splits
+  tl.fromTo(["#barL", "#barR"], { scaleX: 0, rotation: -2 }, { scaleX: 1, rotation: -2, duration: 0.35, ease: "back.out(2.2)" }, 1.9);
+  tl.fromTo(["#bt1", "#bt2"], { opacity: 0 }, { opacity: 1, duration: 0.1 }, 2.2);
+  tl.fromTo("#beam2", { y: 0 }, { y: -980, duration: 0.8, ease: "power3.out" }, 2.4);
+  tl.to(cam, { x: "+=14", duration: 0.05, yoyo: true, repeat: 5, ease: "none" }, 3.15);
+  tl.to("#beam2", { y: -1020, duration: 0.9, ease: "sine.inOut", yoyo: true, repeat: 1 }, 3.2);
+  tl.to("#barL", { x: -620, y: 120, rotation: -28, duration: 0.7, ease: "power3.out" }, 4.3);
+  tl.to("#barR", { x: 620, y: 80, rotation: 24, duration: 0.7, ease: "power3.out" }, 4.3);
+  tl.to(["#bt1", "#bt2"], { opacity: 0, duration: 0.2 }, 4.3);
+  tl.to("#beam2", { y: -3400, duration: 0.9, ease: "power2.in" }, 4.35);
+  // "or our idea of distance is wrong": tape slides in, gets crossed out, wobbles
+  tl.to("#tm", { width: 960, duration: 0.8, ease: "power3.out" }, 5.3);
+  K.draw(tl, document.getElementById("x1"), 6.5, 0.35);
+  K.draw(tl, document.getElementById("x2"), 6.9, 0.35);
+  tl.to("#tm", { rotation: 3, duration: 0.12, yoyo: true, repeat: 5, ease: "sine.inOut" }, 7.4);
+  tl.to(cam, Object.assign(K.cam(540, 1400, 1.12), { duration: 2.2, ease: "power1.inOut" }), 7.0);
+  // diagonal whip out
+  tl.to(cam, { x: "-=1300", y: "+=500", rotation: 6, duration: 0.6, ease: "power3.in" }, 9.4);
+  K.blurOut(tl, cam, 9.5, 0.5);
+  K.boil(tl, ".boil", { seed: 2 });
+  K.finish("s2", tl, 10);
+</script>
+</body>
+</html>

@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en" data-resolution="portrait">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=1080, height=1920" />
+<script src="assets/gsap.min.js"></script>
+<script src="assets/kit.js"></script>
+<link rel="stylesheet" href="assets/kit.css" />
+</head>
+<body>
+<div id="root" data-composition-id="s6" data-start="0" data-duration="10" data-width="1080" data-height="1920">
+  <div class="frame clip" data-start="0" data-duration="10">
+    <div class="grade">
+      <div id="cam" style="width:7000px;height:9000px">
+        <img class="bgpaper" src="assets/bg_paper.png" style="left:-600px;top:-800px;width:8200px;height:10600px" />
+        <div id="pages" style="position:absolute;left:0;top:0"></div>
+        <div class="pin" id="halo" style="left:2700px;top:3700px;width:1600px;height:1600px;border-radius:50%;background:radial-gradient(circle,rgba(255,236,150,.95) 30%,rgba(255,190,70,0) 70%)"></div>
+        <div class="pin shadow-lg" id="bubble" style="left:3030px;top:4030px;width:940px;height:940px"><div class="boil"><img src="assets/bubble.png" /></div></div>
+        <div id="gals" style="position:absolute;left:0;top:0"></div>
+        <div class="tm-wrap" id="tm" style="left:3500px;top:4440px;width:0px"><img src="assets/tape_measure.png" /></div>
+        <svg class="ink" style="left:0;top:0" width="7000" height="9000"><path id="ring" stroke="#ff5a45" stroke-width="70" d="M 3500 3780 C 4040 3770 4300 4180 4290 4520 C 4280 4920 3920 5240 3480 5230 C 3060 5220 2700 4920 2710 4500 C 2720 4060 3080 3790 3560 3790 C 3700 3790 3800 3820 3880 3860" /></svg>
+      </div>
+    </div>
+    <div class="overlay leak"></div>
+    <div class="overlay vignette"></div>
+    <img class="overlay grain" src="assets/grain_0.png" />
+    <img class="overlay grain" src="assets/grain_1.png" />
+    <img class="overlay grain" src="assets/grain_2.png" />
+  </div>
+</div>
+<script>
+  (function () {
+    const r = K.rng(606);
+    const gb = document.getElementById("gals");
+    for (let i = 0; i < 200; i++) {
+      const a = r() * Math.PI * 2, d = Math.sqrt(r()) * 400, s = 26 + Math.pow(r(), 2) * 52;
+      const el = document.createElement("img");
+      el.src = "assets/mini_galaxy_" + Math.floor(r() * 6) + ".png";
+      el.style.cssText = "position:absolute;width:" + s + "px;height:" + s + "px;left:" + (3500 + Math.cos(a) * d - s / 2) + "px;top:" + (4500 + Math.sin(a) * d - s / 2) + "px;transform:rotate(" + Math.floor((r() - 0.5) * 60) + "deg)";
+      gb.appendChild(el);
+    }
+    // endless pages of universe, tiled in every direction
+    const pg = document.getElementById("pages");
+    for (let row = 0; row < 12; row++) {
+      for (let col = 0; col < 11; col++) {
+        const x = -250 + col * 660 + (row % 2) * 120 + (r() - 0.5) * 80;
+        const y = -300 + row * 850 + (r() - 0.5) * 80;
+        const p = document.createElement("div");
+        p.className = "pin page";
+        p.style.cssText = "left:" + x + "px;top:" + y + "px;width:700px;height:900px;transform:rotate(" + ((r() - 0.5) * 10).toFixed(1) + "deg)";
+        p.dataset.d = Math.hypot(x + 350 - 3500, y + 450 - 4500);
+        p.innerHTML = '<img src="assets/universe_page.png" />';
+        pg.appendChild(p);
+      }
+    }
+  })();
+  const tl = gsap.timeline({ paused: true });
+  const cam = "#cam";
+  tl.set(cam, K.cam(3500, 4500, 1.05), 0);
+  K.blurIn(tl, cam, 0);
+  // "It may be two hundred fifty times bigger, or infinite": the great pull-back
+  tl.to(cam, Object.assign(K.cam(3500, 4500, 0.23), { duration: 6.0, ease: "power2.inOut" }), 0.2);
+  document.querySelectorAll(".page").forEach(function (p) {
+    const t = 0.6 + Math.min(4.6, (+p.dataset.d / 4200) * 4.4);
+    tl.fromTo(p, { opacity: 0, scale: 0.85 }, { opacity: 1, scale: 1, duration: 0.5, ease: "back.out(1.6)" }, t);
+  });
+  tl.to("#tm", { width: 3600, duration: 5.5, ease: "power1.in" }, 0.6);
+  // "That oldest light was never the edge, just our horizon": circle our tiny bubble
+  tl.fromTo("#halo", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 1.2, ease: "power2.out" }, 6.0);
+  K.draw(tl, document.getElementById("ring"), 6.4, 1.0);
+  tl.to(cam, Object.assign(K.cam(3500, 4500, 0.205), { duration: 3.0, ease: "sine.inOut" }), 6.3);
+  K.blurOut(tl, cam, 9.45, 0.55);
+  K.boil(tl, ".boil", { seed: 6 });
+  K.finish("s6", tl, 10);
+</script>
+</body>
+</html>

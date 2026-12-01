@@ -18,7 +18,7 @@
 - Scene 2: Nothing outruns light. So either the universe broke its own speed limit, or our idea of distance is wrong.
 - Scene 3: The trick is that space itself stretches. While the light traveled toward us, the road beneath it kept growing longer.
 - Scene 4: That stretch gives us a bubble ninety-three billion light-years wide, holding somewhere between one hundred billion and two trillion galaxies.
-- Scene 5: But that bubble only marks how far light has had time to reach us. The universe keeps going past it.
+- Scene 5: But that bubble only marks how far light has had time to reach us. The universe itself keeps going, far beyond it.
 - Scene 6: It may be two hundred fifty times bigger, or infinite. That oldest light was never the edge, just our horizon.
 
 ## Style key variants (9:16, Nano Banana Pro)
