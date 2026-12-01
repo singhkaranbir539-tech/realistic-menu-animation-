@@ -32,7 +32,7 @@
   (function () {
     const r = K.rng(606);
     const gb = document.getElementById("gals");
-    for (let i = 0; i < 200; i++) {
+    for (let i = 0; i < 120; i++) {
       const a = r() * Math.PI * 2, d = Math.sqrt(r()) * 400, s = 26 + Math.pow(r(), 2) * 52;
       const el = document.createElement("img");
       el.src = "assets/mini_galaxy_" + Math.floor(r() * 6) + ".png";
@@ -49,7 +49,7 @@
         p.className = "pin page";
         p.style.cssText = "left:" + x + "px;top:" + y + "px;width:700px;height:900px;transform:rotate(" + ((r() - 0.5) * 10).toFixed(1) + "deg)";
         p.dataset.d = Math.hypot(x + 350 - 3500, y + 450 - 4500);
-        p.innerHTML = '<img src="assets/universe_page.png" />';
+        p.innerHTML = '<img src="assets/universe_page_' + ((row * 11 + col) % 3) + '.png" />';
         pg.appendChild(p);
       }
     }

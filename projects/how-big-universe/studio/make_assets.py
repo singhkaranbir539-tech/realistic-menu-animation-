@@ -111,7 +111,7 @@ def halftone(h, w, spacing, angle, radius_map, offset=(0, 0)):
 # --------------------------------------------------------------- backgrounds
 def make_background():
     rng = np.random.default_rng(1)
-    h, w = 2400, 1400  # oversized for camera moves
+    h, w = 3840, 2240  # oversized for camera moves (hi-res)
     tex = paper_texture(h, w, rng, 1.0)
     base = np.ones((h, w, 3)) * SUN
     # warm deeper corners + golden light leak
@@ -127,10 +127,10 @@ def make_background():
     rgb *= tex[..., None]
     # risograph halftone: deep yellow dots + misregistered coral layer, fading
     tone = 0.25 + 0.55 * fbm(h, w, 500, 3, rng)
-    dots = halftone(h, w, 16, math.radians(15), tone)
+    dots = halftone(h, w, 24, math.radians(15), tone)
     rgb = rgb * (1 - 0.22 * dots[..., None]) + SUN_DEEP * 0.22 * dots[..., None]
     tone2 = np.clip(fbm(h, w, 420, 3, rng) * 1.4 - 0.55, 0, 1)
-    dots2 = halftone(h, w, 16, math.radians(15), tone2, offset=(3, 2))
+    dots2 = halftone(h, w, 24, math.radians(15), tone2, offset=(4, 3))
     rgb = rgb * (1 - 0.18 * dots2[..., None]) + CORAL * 0.18 * dots2[..., None]
     # a couple of soft fold lines
     for fx in (0.38, 0.71):
@@ -355,10 +355,10 @@ def make_grain():
 def make_space_grid():
     """Rubbery 'fabric of space' sheet: cream paper with an even navy dot grid."""
     rng = np.random.default_rng(21)
-    h, w = 1700, 1300
+    h, w = 2550, 1950
     tex = paper_texture(h, w, rng, 0.7)
     rgb = np.ones((h, w, 3)) * CREAM * tex[..., None]
-    dots = halftone(h, w, 52, 0, np.full((h, w), 0.28))
+    dots = halftone(h, w, 78, 0, np.full((h, w), 0.28))
     rgb = rgb * (1 - 0.85 * dots[..., None]) + NAVY * 0.85 * dots[..., None]
     alpha = torn_mask(h, w, 24, rng)
     save(to_img(rgb, alpha), "space_grid.png")
@@ -460,9 +460,9 @@ def make_marker_texture():
 def main():
     print("generating assets ->", OUT)
     make_background()
-    make_sheet("sheet_navy.png", NAVY, 620, 820, 31, dots=np.array([0.1, 0.15, 0.4]))
-    make_sheet("sheet_coral.png", CORAL, 640, 520, 32, dots=np.array([0.9, 0.3, 0.25]))
-    make_sheet("sheet_cream.png", CREAM, 700, 900, 33)
+    make_sheet("sheet_navy.png", NAVY, 1240, 1640, 31, dots=np.array([0.1, 0.15, 0.4]))
+    make_sheet("sheet_coral.png", CORAL, 1280, 1040, 32, dots=np.array([0.9, 0.3, 0.25]))
+    make_sheet("sheet_cream.png", CREAM, 1400, 1800, 33)
     cutout(spiral_galaxy(620, 41, 0.55, 2, 3.0, "warm"), "galaxy_a.png", 42)
     cutout(spiral_galaxy(560, 43, 0.85, 3, 2.4, "cool"), "galaxy_b.png", 44)
     cutout(elliptical_galaxy(420, 45), "galaxy_c.png", 46)

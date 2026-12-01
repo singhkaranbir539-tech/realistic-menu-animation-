@@ -35,7 +35,7 @@
   // Build the galaxy confetti deterministically.
   (function () {
     const r = K.rng(404), box = document.getElementById("gals");
-    const N = 240;
+    const N = 140;
     for (let i = 0; i < N; i++) {
       const a = r() * Math.PI * 2, d = Math.sqrt(r()) * 400, s = 26 + Math.pow(r(), 2) * 52;
       const el = document.createElement("img");

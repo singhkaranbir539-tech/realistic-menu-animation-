@@ -64,7 +64,23 @@ window.K = (function () {
     tl.to(el, { filter: "blur(30px)", duration: d || 0.5, ease: "power2.in" }, t);
   }
 
+  // Floating dust + soft bokeh, drifting at two speeds for depth.
+  function dust(tl, dur) {
+    const frame = document.querySelector(".frame");
+    const leak = document.querySelector(".leak");
+    if (!frame || document.querySelector(".dust")) return;
+    [0, 1].forEach(function (k) {
+      const el = document.createElement("img");
+      el.src = "assets/dust_" + k + ".png";
+      el.className = "overlay dust";
+      el.style.cssText = "height:2400px;mix-blend-mode:screen;opacity:" + (k ? 0.7 : 0.55);
+      frame.insertBefore(el, leak);
+      tl.fromTo(el, { y: k ? -40 : 0, x: 0 }, { y: k ? -480 : -240, x: k ? 30 : -20, duration: dur, ease: "none" }, 0);
+    });
+  }
+
   function finish(id, tl, dur) {
+    dust(tl, dur);
     grain(tl, dur);
     leak(tl, dur);
     tl.set({}, {}, dur);

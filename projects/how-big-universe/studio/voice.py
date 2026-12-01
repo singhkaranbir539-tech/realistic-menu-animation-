@@ -12,18 +12,23 @@ LINES = [
     "But that bubble only marks how far light has had time to reach us. The universe itself keeps going, far beyond it.",
     "It may be two hundred fifty times bigger, or infinite. That oldest light was never the edge, just our horizon.",
 ]
-env = dict(os.environ, SSL_CERT_FILE="/root/.ccr/ca-bundle.crt")
-proxy = os.environ.get("HTTPS_PROXY", "")
-only = [int(a) for a in sys.argv[1:]] or range(1, 7)
-rate = os.environ.get("RATE", "+0%")
-for i in only:
-    out = os.path.join(PROJ, "voice", f"block{i:02d}.mp3")
-    for attempt in range(4):
-        cmd = ["edge-tts", "--voice", VOICE, f"--rate={rate}", "--text", LINES[i - 1], "--write-media", out]
-        if proxy:
-            cmd[1:1] = ["--proxy", proxy]
-        r = subprocess.run(cmd, env=env, capture_output=True)
-        if r.returncode == 0 and os.path.getsize(out) > 0:
-            break
-    d = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", out], capture_output=True, text=True).stdout.strip()
-    print(f"block{i:02d} {d}s")
+def main():
+    env = dict(os.environ, SSL_CERT_FILE="/root/.ccr/ca-bundle.crt")
+    proxy = os.environ.get("HTTPS_PROXY", "")
+    only = [int(a) for a in sys.argv[1:]] or range(1, 7)
+    rate = os.environ.get("RATE", "+0%")
+    for i in only:
+        out = os.path.join(PROJ, "voice", f"block{i:02d}.mp3")
+        for attempt in range(4):
+            cmd = ["edge-tts", "--voice", VOICE, f"--rate={rate}", "--text", LINES[i - 1], "--write-media", out]
+            if proxy:
+                cmd[1:1] = ["--proxy", proxy]
+            r = subprocess.run(cmd, env=env, capture_output=True)
+            if r.returncode == 0 and os.path.getsize(out) > 0:
+                break
+        d = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", out], capture_output=True, text=True).stdout.strip()
+        print(f"block{i:02d} {d}s")
+
+
+if __name__ == "__main__":
+    main()

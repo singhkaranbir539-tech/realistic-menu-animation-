@@ -38,7 +38,7 @@
     const r = K.rng(505);
     // galaxies inside the bubble (already there, as at the end of scene 4)
     const gb = document.getElementById("gals");
-    for (let i = 0; i < 200; i++) {
+    for (let i = 0; i < 120; i++) {
       const a = r() * Math.PI * 2, d = Math.sqrt(r()) * 400, s = 26 + Math.pow(r(), 2) * 52;
       const el = document.createElement("img");
       el.src = "assets/mini_galaxy_" + Math.floor(r() * 6) + ".png";
@@ -53,7 +53,7 @@
       const page = document.createElement("div");
       page.className = "pin shadow";
       page.style.cssText = "left:" + p[0] + "px;top:" + p[1] + "px;width:700px;height:900px;transform:rotate(" + rot + "deg)";
-      page.innerHTML = '<img src="assets/universe_page.png" />';
+      page.innerHTML = '<img src="assets/universe_page_' + (i % 3) + '.png" />';
       pg.appendChild(page);
       const flap = document.createElement("div");
       flap.className = "pin shadow-lg flap";

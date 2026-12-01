@@ -216,7 +216,7 @@ def scene(n):
         P(pop(rng, 0.7), 0.5); P(pop(rng, 1.4), 0.6)
         P(zip_(0.55, rng, 60, 40), 1.6, 0, 0.9)
         P(squeak(0.9, rng), 2.4, 0.2)
-        N = 240
+        N = 140
         for i in range(N):
             t = 4.2 + 4.4 * math.sqrt(i / N)
             P(pop(rng, 1.4 + rng.random() * 1.5), t, rng.random() * 1.6 - 0.8, 0.12 + 0.1 * rng.random())
