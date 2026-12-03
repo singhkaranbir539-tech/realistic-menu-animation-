@@ -1,0 +1,247 @@
+{
+  "title": "THE MAGNETIC MONSTERS",
+  "runtime_seconds": 1200,
+  "fps": 24,
+  "resolution": [1920, 1080],
+  "generation": {
+    "aspect_ratio": "16:9",
+    "clip_lengths_supported": [5, 10],
+    "style_lock": "Photoreal cinematic space documentary, large-format digital cinema look, anamorphic lens character, physically based lighting, deep true blacks, HDR highlights, restrained teal-and-amber grade, subtle film grain, smooth stable camera motion",
+    "negative_prompt": "text, captions, subtitles, logos, watermark, UI, cartoon, illustration, low detail, flicker, jitter, warped geometry, morphing, extra limbs, distorted faces, oversaturated colors"
+  },
+  "acts": [
+    {
+      "name": "COLD OPEN: THE DAY THE SKY FLICKERED",
+      "shots": [
+        {"id": "shot_01", "start": 0, "end": 25, "title": "", "hud": "DECEMBER 27, 2004 // LOW EARTH ORBIT", "sub_shots": [
+          "Slow drift over Earth's night side from low orbit, amber city lights glowing beneath thin cloud, a thin green airglow band hugging the curved horizon, crisp steady stars",
+          "Camera tilts up from the dark Earth limb to green and violet aurora curtains rippling over the polar horizon, slow graceful motion, stars behind",
+          "Locked-off wide shot of Earth's curved night horizon; a faint violet glow briefly washes across the upper atmosphere, then fades back to calm"
+        ]},
+        {"id": "shot_02", "start": 25, "end": 48, "title": "", "hud": "TELEMETRY ANOMALY // DETECTOR SATURATION", "sub_shots": [
+          "Close tracking shot along a scientific satellite's gold-foil body and solar panels in orbit, cool metallic specular highlights, Earth glowing softly far below",
+          "Macro on a satellite instrument housing as its small status lights flick from green to red, faint lens flare, black space behind",
+          "Wide shot of the satellite silhouetted against Earth's limb; a sudden brief wash of violet light sweeps across its panels, then darkness returns"
+        ]},
+        {"id": "shot_03", "start": 48, "end": 85, "title": "", "hud": "SOLAR SYSTEM -> ORION ARM", "sub_shots": [
+          "Camera pulls back from Earth with the Moon entering frame, both sunlit crescents, smooth accelerating dolly out into black space",
+          "Pullback continues past small rust-red Mars, the Sun a brilliant point behind it, vast stillness of space",
+          "Pullback past Jupiter's banded disk and its moons, the inner Solar System shrinking to a single bright star",
+          "The Sun recedes into the dense star field of the Orion Arm, the glowing band of the Milky Way rising ahead"
+        ]},
+        {"id": "shot_04", "start": 85, "end": 115, "title": "", "hud": "DISTANCE: ~30,000-50,000 LIGHT-YEARS // SAGITTARIUS", "sub_shots": [
+          "High-speed forward flight through the Milky Way disk, dark dust lanes sliding past the lens, blue-white star clusters rushing by with strong parallax",
+          "Flight through a vast volumetric dust cloud lit from within by young blue stars, rim-lit filaments, deep layered depth",
+          "Emerging from the dust into a crowded star field, a dense cluster of massive young stars glowing ahead, camera decelerating"
+        ]},
+        {"id": "shot_05", "start": 115, "end": 140, "title": "", "hud": "OBJECT: SGR 1806-20 // DIAMETER: ~20 KM", "sub_shots": [
+          "Slow push-in toward one tiny, intensely bright star hidden among a dense cluster of massive blue stars",
+          "Reveal of a small dense neutron star rotating, its surface glowing pale blue-white, laced with bright arcing magnetic field lines",
+          "Close orbit around the magnetar, glowing blue magnetic loops arching from its poles, thin plasma glow against deep black space"
+        ]},
+        {"id": "shot_06", "start": 140, "end": 155, "title": "THE MAGNETIC MONSTERS", "hud": "", "sub_shots": [
+          "Slow orbital shot around a spinning blue magnetar, a distant dark nebula behind it, shallow depth of field",
+          "Camera drifts back until the magnetar is a small glowing point in the lower third, wide empty dark space above, calm and ominous"
+        ]}
+      ]
+    },
+    {
+      "name": "ACT I: THE DEATH OF A GIANT",
+      "shots": [
+        {"id": "shot_07", "start": 155, "end": 195, "title": "", "hud": "PROGENITOR STAR // MASSIVE BLUE SUPERGIANT", "sub_shots": [
+          "Colossal blue supergiant star filling the frame, enormous convection cells boiling across its surface, slow push-in",
+          "Close on the supergiant's limb, giant prominences and streams of ionized wind peeling off into space",
+          "Wide shot of the blue supergiant shedding glowing shells of gas into a surrounding nebula, slow lateral drift",
+          "Time-lapse of the supergiant's surface growing more turbulent and unstable, pulsing irregularly, tension building"
+        ]},
+        {"id": "shot_08", "start": 195, "end": 235, "title": "", "hud": "FUSION SHELLS: H -> He -> C -> Ne -> O -> Si -> Fe", "sub_shots": [
+          "Clean scientific cutaway of a massive star sliced in half, concentric glowing shells revealed, camera slowly orbiting",
+          "Push-in through the layered shells, each a distinct glowing hue from the cool outer envelope to the hot inner layers",
+          "Close on a dull grey inert iron core at the centre, wrapped by a thin intensely bright burning shell, heavy and still",
+          "The grey iron core visibly grows as the burning shells press in around it, slow push-in, rising sense of pressure"
+        ]},
+        {"id": "shot_09", "start": 235, "end": 270, "title": "", "hud": "CORE COLLAPSE // INFALL UP TO ~0.25c", "sub_shots": [
+          "The iron core suddenly collapses inward, surrounding layers caving toward a single point at extreme speed",
+          "High-speed slow motion of the core crushed into a tiny dense bright sphere as matter slams onto it",
+          "The core rebounds, a blinding white-blue shockwave bursting outward through the infalling layers",
+          "Wide view as a flash of neutrino light passes through the whole star from inside while its outer surface is still calm"
+        ]},
+        {"id": "shot_10", "start": 270, "end": 305, "title": "", "hud": "CORE-COLLAPSE SUPERNOVA", "sub_shots": [
+          "The star's surface bursts open in a supernova explosion of white light, extreme high-dynamic-range glare and bloom",
+          "Glowing filaments of gas tearing outward from the blast, crimson, gold and teal, turbulent fluid detail",
+          "Wide pullback as the expanding blast wave lights up the surrounding interstellar gas clouds",
+          "Very wide shot: the supernova a brilliant point outshining every neighbouring star, slowly softening"
+        ]},
+        {"id": "shot_11", "start": 305, "end": 330, "title": "", "hud": "REMNANT: NEUTRON STAR", "sub_shots": [
+          "Drifting forward through expanding red and blue supernova remnant filaments, glowing gas parting before the camera",
+          "The filaments part to reveal a tiny blazing white point at the centre, pulsing steadily",
+          "Push-in toward the pinpoint neutron star, its glow flaring with each rotation, remnant gas glowing behind it"
+        ]},
+        {"id": "shot_12", "start": 330, "end": 360, "title": "", "hud": "DIAMETER: ~20 KM // MASS: ~1.4 SOLAR MASSES", "sub_shots": [
+          "Night aerial over a modern city skyline, lights glittering, a glowing translucent blue sphere as wide as the whole city hovering above it",
+          "Slow tilt down from the hovering translucent sphere to the city streets far below, conveying its vast scale",
+          "Wide shot of the translucent sphere above the night city, the entire metropolis fitting beneath its diameter"
+        ]},
+        {"id": "shot_13", "start": 360, "end": 385, "title": "", "hud": "1 TEASPOON = ~1,000,000,000 TONS", "sub_shots": [
+          "Minimalist dark void, a single silver teaspoon filled with softly glowing blue-white matter under one spotlight, slow push-in",
+          "The glowing teaspoon placed on one side of a giant brass balance scale, a whole rocky mountain resting on the other side",
+          "The scale slams down on the teaspoon side, the mountain lifted into the air, dramatic low angle"
+        ]},
+        {"id": "shot_14", "start": 385, "end": 400, "title": "", "hud": "SURFACE GRAVITY: ~100 BILLION g", "sub_shots": [
+          "Extreme close-up skimming the smooth curved horizon of a neutron star, glowing crust below, black sky above",
+          "A tiny object streaks down toward the surface and strikes it with a blinding flash of light"
+        ]}
+      ]
+    },
+    {
+      "name": "ACT II: COSMIC LIGHTHOUSES",
+      "shots": [
+        {"id": "shot_15", "start": 400, "end": 435, "title": "", "hud": "CONSERVATION OF ANGULAR MOMENTUM", "sub_shots": [
+          "Figure skater gliding on dark ice under a single spotlight, arms outstretched, a slow spin beginning",
+          "The skater pulls arms inward and the spin accelerates, rim light tracing the motion, slow motion",
+          "Close-up of the blurred fast-spinning skater, fine ice spray catching the spotlight",
+          "The spinning skater's bright silhouette blends into a rapidly spinning glowing star in space"
+        ]},
+        {"id": "shot_16", "start": 435, "end": 475, "title": "", "hud": "CAMBRIDGE, ENGLAND // 1967", "sub_shots": [
+          "1960s rural English field at night, long rows of wooden posts strung with thousands of wire dipole antennas stretching into darkness, cool moonlight",
+          "Slow crane shot rising over a vast field of wooden posts and wire antennas covering several acres, frost on the grass, stars overhead",
+          "Ground-level dolly along a single row of wooden posts and taut wires, light mist, period-accurate details",
+          "Interior of a small 1960s observatory hut, warm lamplight, analog paper chart recorders running, cables across the floor"
+        ]},
+        {"id": "shot_17", "start": 475, "end": 510, "title": "", "hud": "SIGNAL CP 1919 // PERIOD: 1.337 SECONDS", "sub_shots": [
+          "Macro top-down shot of a vintage paper chart recorder, ink pen tracing a noisy line, warm desk lamp",
+          "The ink pen suddenly draws sharp, evenly spaced spikes in a precise rhythm, macro detail on the wet ink",
+          "Slow pan along a long roll of chart paper covered in regularly spaced pulses",
+          "A hand with a pencil circles the pulses on the chart paper, 1960s cuff and wristwatch, warm lamplight"
+        ]},
+        {"id": "shot_18", "start": 510, "end": 550, "title": "", "hud": "ROTATING PULSAR // LIGHTHOUSE BEAMS", "sub_shots": [
+          "Rapidly spinning neutron star with a tilted magnetic axis, twin blue radiation beams sweeping through space",
+          "Camera placed in the beam's path, a blue lighthouse flash sweeping past the lens at regular intervals",
+          "Wide shot of the pulsar's twin beams sweeping across a dense field of stars",
+          "Distant view: the pulsar reduced to a steadily blinking point of light among the stars"
+        ]},
+        {"id": "shot_19", "start": 550, "end": 585, "title": "", "hud": "CRAB PULSAR // ~30 ROTATIONS / SEC", "sub_shots": [
+          "Wide view of the Crab Nebula, glowing red and orange gas filaments around a blue-white glowing core",
+          "Slow push-in through the nebula's tangled filaments toward its bright inner region",
+          "The central pulsar revealed inside a glowing blue torus, thin jets streaming from both poles",
+          "Close on the Crab pulsar flickering rapidly, rings of glowing wind rippling outward"
+        ]},
+        {"id": "shot_20", "start": 585, "end": 615, "title": "", "hud": "PSR J1748-2446ad // 716 ROTATIONS / SEC", "sub_shots": [
+          "Millisecond pulsar beside a bloated orange companion star, a stream of glowing plasma flowing between them",
+          "Close on the plasma stream spiralling into a swirling accretion disk around the neutron star",
+          "The neutron star spun up into a blinding blue-white blur at the centre of the swirling disk"
+        ]},
+        {"id": "shot_21", "start": 615, "end": 635, "title": "", "hud": "EQUATORIAL VELOCITY: ~70,000 KM/S (~0.24c)", "sub_shots": [
+          "Low grazing flight over the crust of a fast-spinning neutron star, the surface streaking past beneath the camera",
+          "Horizon view from the surface, background stars bending and smearing from extreme gravitational light distortion"
+        ]}
+      ]
+    },
+    {
+      "name": "ACT III: AWAKENING THE MAGNETIC MONSTERS",
+      "shots": [
+        {"id": "shot_22", "start": 635, "end": 680, "title": "", "hud": "CONVECTIVE DYNAMO // FIRST SECONDS", "sub_shots": [
+          "Cutaway of a newborn neutron star's interior, boiling white-hot nuclear fluid in giant convection cells",
+          "Faint thin magnetic field lines drawn into the churning fluid, stretching and twisting",
+          "The field lines wind into thick glowing blue flux ropes as the fluid churns faster",
+          "Pullback: the whole stellar interior laced with glowing blue magnetic ropes",
+          "Exterior view: the newborn star's magnetic field erupting outward into enormous glowing loops"
+        ]},
+        {"id": "shot_23", "start": 680, "end": 735, "title": "", "hud": "MAGNETIC FIELD: UP TO ~10^15 GAUSS", "sub_shots": [
+          "Modern hospital MRI scanner room in cool blue light, slow dolly toward the scanner ring",
+          "Close on the MRI magnet ring, faint visualized blue magnetic field lines glowing around it",
+          "Camera pulls back through the wall into night sky, the glowing field lines continuing outward",
+          "The glowing ring shape dissolves into a blazing blue magnetar in deep space",
+          "Wide shot of the magnetar with enormous magnetic loops reaching far beyond its surface",
+          "Slow orbit around the magnetar's vast magnetic field, conveying overwhelming scale"
+        ]},
+        {"id": "shot_24", "start": 735, "end": 775, "title": "", "hud": "DISTANCE: ~192,000 KM (HALFWAY TO THE MOON)", "sub_shots": [
+          "Wide shot: Earth on the left, the Moon on the right, a small glowing blue magnetar placed halfway between them",
+          "Magnetic influence visualized as faint blue ripples spreading from the magnetar toward Earth",
+          "The ripples reach Earth, the planet's own magnetic field lines visibly bending and distorting",
+          "Close on Earth's night side as city lights flicker"
+        ]},
+        {"id": "shot_25", "start": 775, "end": 810, "title": "", "hud": "MAGNETIC DATA ERASED", "sub_shots": [
+          "Macro of a spinning hard drive platter under cold blue rim light, read head flickering",
+          "Magnetic compass on a dark table, its needle spinning erratically",
+          "Macro of a credit card's magnetic stripe, a faint blue shimmer passing across it",
+          "Server room aisle, rows of blinking status lights going dark one by one"
+        ]},
+        {"id": "shot_26", "start": 810, "end": 855, "title": "", "hud": "ATOMS STRETCHED ~200x THINNER", "sub_shots": [
+          "Subatomic visualization: a spherical glowing electron cloud around a tiny bright nucleus, soft volumetric light",
+          "Blue magnetic field lines enter the frame and the electron cloud begins to stretch along them",
+          "The cloud elongates into a thin needle-like cylinder",
+          "Many atoms lined up as glowing needles along the field lines, forming long chains",
+          "Pullback revealing the needle-shaped atoms cover the magnetar's surface"
+        ]},
+        {"id": "shot_27", "start": 855, "end": 900, "title": "", "hud": "VACUUM BIREFRINGENCE", "sub_shots": [
+          "A beam of white starlight travelling through dark space toward a glowing magnetar",
+          "The beam passes close to the magnetar, entering its intense magnetic field",
+          "The beam splits into two separate rays, like light passing through a crystal",
+          "Close on the two diverging rays, one cool blue and one warm white, against black space",
+          "Wide shot: empty space around the magnetar shimmering faintly like clear crystal"
+        ]}
+      ]
+    },
+    {
+      "name": "ACT IV: STARQUAKES AND FLASHES ACROSS THE UNIVERSE",
+      "shots": [
+        {"id": "shot_28", "start": 900, "end": 940, "title": "", "hud": "NUCLEAR PASTA // ~10 BILLION x STRONGER THAN STEEL", "sub_shots": [
+          "Macro cross-section of neutron star crust, a crystalline iron lattice glowing at the surface",
+          "Camera descends through the lattice into denser, brighter layers",
+          "Nuclear pasta revealed: iridescent tubes and flat sheets packed tightly together",
+          "Extreme close-up on the pasta sheets bending under immense pressure"
+        ]},
+        {"id": "shot_29", "start": 940, "end": 975, "title": "", "hud": "STARQUAKE // CRUST FRACTURE", "sub_shots": [
+          "Tight shot of a magnetar's crust, twisted blue flux lines straining above the surface",
+          "Hairline cracks spreading across the crust as the field twists tighter",
+          "A jagged fissure snaps open with a blinding violet flash",
+          "Wide view: a violet fireball of plasma erupting from the magnetar's surface"
+        ]},
+        {"id": "shot_30", "start": 975, "end": 1015, "title": "", "hud": "0.2 SECONDS = >100,000 YEARS OF SOLAR OUTPUT", "sub_shots": [
+          "Top-down 3D map of the Milky Way, a bright marker on the far side of the galaxy from the Sun",
+          "A violet shell of gamma rays erupts from the marker",
+          "The violet shell sweeps across the galactic disk toward the Sun's position",
+          "The wave reaches Earth and the night sky flashes briefly violet"
+        ]},
+        {"id": "shot_31", "start": 1015, "end": 1050, "title": "", "hud": "FAST RADIO BURSTS // EXTRAGALACTIC", "sub_shots": [
+          "Deep intergalactic space filled with thousands of distant galaxies, slow drift",
+          "A brief millisecond flash of cyan radio light blinks in one distant galaxy",
+          "Brief cyan flashes blink across many galaxies at random",
+          "Radio telescope at night aimed at the sky, data traces on monitors in a control room"
+        ]},
+        {"id": "shot_32", "start": 1050, "end": 1090, "title": "", "hud": "SGR 1935+2154 // APRIL 28, 2020", "sub_shots": [
+          "A magnetar inside the Milky Way's disk, bright and calm",
+          "The magnetar fires a violet X-ray burst and a cyan radio pulse at the same instant",
+          "The pulses travel across the galaxy toward Earth",
+          "Long cylindrical radio telescope reflectors at night receive the signal, control room monitors spike"
+        ]}
+      ]
+    },
+    {
+      "name": "OUTRO: THE GOLDEN LEGACY OF DEAD STARS",
+      "shots": [
+        {"id": "shot_33", "start": 1090, "end": 1125, "title": "", "hud": "MAGNETIC DECAY // ~10,000 YEARS", "sub_shots": [
+          "Spinning magnetar with bright blue magnetic loops, time-lapse",
+          "The loops dim and shrink as the star's spin slows",
+          "The star's glow fades to a dull dark surface",
+          "A quiet dark neutron star drifting in black space, faint starlight on its surface"
+        ]},
+        {"id": "shot_34", "start": 1125, "end": 1165, "title": "", "hud": "BINARY NEUTRON STAR MERGER // KILONOVA", "sub_shots": [
+          "Two neutron stars orbiting each other and spiralling closer, faint ripples in space around them",
+          "The spiral tightens, the two stars blurring as they speed up",
+          "The two stars merge in a brilliant kilonova explosion",
+          "Golden plumes of debris expanding outward into a glowing nebula"
+        ]},
+        {"id": "shot_35", "start": 1165, "end": 1185, "title": "", "hud": "R-PROCESS // GOLD & PLATINUM", "sub_shots": [
+          "Warm macro of pure gold nuggets under soft amber light",
+          "The gold dissolves into glowing golden interstellar dust"
+        ]},
+        {"id": "shot_36", "start": 1185, "end": 1200, "title": "", "hud": "ORION ARM -> EARTH", "sub_shots": [
+          "Smooth camera pullback along the Orion Arm past our yellow Sun",
+          "Real night-sky time-lapse of the Milky Way over a quiet desert"
+        ]}
+      ]
+    }
+  ]
+}
