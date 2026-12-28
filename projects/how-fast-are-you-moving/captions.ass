@@ -1,0 +1,135 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Inter Black,80,&H00D4EEF8,&H00D4EEF8,&H005C2216,&H64000000,0,0,0,0,100,100,0,0,3,18,7,2,70,70,300,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.35,0:00:00.72,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}Sit {\c&H00D4EEF8}perfectly {\c&H00D4EEF8}still.
+Dialogue: 1,0:00:00.72,0:00:01.24,Cap,,0,0,0,,{\c&H00D4EEF8}Sit {\c&H0034CDFF}perfectly {\c&H00D4EEF8}still.
+Dialogue: 1,0:00:01.24,0:00:02.59,Cap,,0,0,0,,{\c&H00D4EEF8}Sit {\c&H00D4EEF8}perfectly {\c&H0034CDFF}still.
+Dialogue: 1,0:00:02.59,0:00:02.90,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}Right {\c&H00D4EEF8}now,
+Dialogue: 1,0:00:02.90,0:00:03.45,Cap,,0,0,0,,{\c&H00D4EEF8}Right {\c&H0034CDFF}now,
+Dialogue: 1,0:00:03.45,0:00:03.55,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}you {\c&H00D4EEF8}are {\c&H00D4EEF8}moving
+Dialogue: 1,0:00:03.55,0:00:03.69,Cap,,0,0,0,,{\c&H00D4EEF8}you {\c&H0034CDFF}are {\c&H00D4EEF8}moving
+Dialogue: 1,0:00:03.69,0:00:04.06,Cap,,0,0,0,,{\c&H00D4EEF8}you {\c&H00D4EEF8}are {\c&H0034CDFF}moving
+Dialogue: 1,0:00:04.06,0:00:04.51,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}faster {\c&H00D4EEF8}than {\c&H00D4EEF8}any
+Dialogue: 1,0:00:04.51,0:00:04.72,Cap,,0,0,0,,{\c&H00D4EEF8}faster {\c&H0034CDFF}than {\c&H00D4EEF8}any
+Dialogue: 1,0:00:04.72,0:00:04.94,Cap,,0,0,0,,{\c&H00D4EEF8}faster {\c&H00D4EEF8}than {\c&H0034CDFF}any
+Dialogue: 1,0:00:04.94,0:00:05.29,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}bullet {\c&H00D4EEF8}ever {\c&H00D4EEF8}fired.
+Dialogue: 1,0:00:05.29,0:00:05.51,Cap,,0,0,0,,{\c&H00D4EEF8}bullet {\c&H0034CDFF}ever {\c&H00D4EEF8}fired.
+Dialogue: 1,0:00:05.51,0:00:06.92,Cap,,0,0,0,,{\c&H00D4EEF8}bullet {\c&H00D4EEF8}ever {\c&H0034CDFF}fired.
+Dialogue: 1,0:00:06.92,0:00:07.11,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}You {\c&H00D4EEF8}just {\c&H00D4EEF8}can't
+Dialogue: 1,0:00:07.11,0:00:07.38,Cap,,0,0,0,,{\c&H00D4EEF8}You {\c&H0034CDFF}just {\c&H00D4EEF8}can't
+Dialogue: 1,0:00:07.38,0:00:07.66,Cap,,0,0,0,,{\c&H00D4EEF8}You {\c&H00D4EEF8}just {\c&H0034CDFF}can't
+Dialogue: 1,0:00:07.66,0:00:07.96,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}feel {\c&H00D4EEF8}it.
+Dialogue: 1,0:00:07.96,0:00:08.51,Cap,,0,0,0,,{\c&H00D4EEF8}feel {\c&H0034CDFF}it.
+Dialogue: 1,0:00:10.35,0:00:10.80,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}Start {\c&H00D4EEF8}small.
+Dialogue: 1,0:00:10.80,0:00:12.18,Cap,,0,0,0,,{\c&H00D4EEF8}Start {\c&H0034CDFF}small.
+Dialogue: 1,0:00:12.18,0:00:12.35,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}At {\c&H00D4EEF8}the {\c&H00D4EEF8}equator,
+Dialogue: 1,0:00:12.35,0:00:12.44,Cap,,0,0,0,,{\c&H00D4EEF8}At {\c&H0034CDFF}the {\c&H00D4EEF8}equator,
+Dialogue: 1,0:00:12.44,0:00:13.20,Cap,,0,0,0,,{\c&H00D4EEF8}At {\c&H00D4EEF8}the {\c&H0034CDFF}equator,
+Dialogue: 1,0:00:13.20,0:00:13.46,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}Earth's {\c&H00D4EEF8}spin {\c&H00D4EEF8}carries
+Dialogue: 1,0:00:13.46,0:00:13.82,Cap,,0,0,0,,{\c&H00D4EEF8}Earth's {\c&H0034CDFF}spin {\c&H00D4EEF8}carries
+Dialogue: 1,0:00:13.82,0:00:14.22,Cap,,0,0,0,,{\c&H00D4EEF8}Earth's {\c&H00D4EEF8}spin {\c&H0034CDFF}carries
+Dialogue: 1,0:00:14.22,0:00:14.36,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}you {\c&H00D4EEF8}at {\c&H00D4EEF8}sixteen
+Dialogue: 1,0:00:14.36,0:00:14.49,Cap,,0,0,0,,{\c&H00D4EEF8}you {\c&H0034CDFF}at {\c&H00D4EEF8}sixteen
+Dialogue: 1,0:00:14.49,0:00:15.03,Cap,,0,0,0,,{\c&H00D4EEF8}you {\c&H00D4EEF8}at {\c&H0034CDFF}sixteen
+Dialogue: 1,0:00:15.03,0:00:15.34,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}hundred {\c&H00D4EEF8}seventy {\c&H00D4EEF8}kilometers
+Dialogue: 1,0:00:15.34,0:00:15.74,Cap,,0,0,0,,{\c&H00D4EEF8}hundred {\c&H0034CDFF}seventy {\c&H00D4EEF8}kilometers
+Dialogue: 1,0:00:15.74,0:00:16.34,Cap,,0,0,0,,{\c&H00D4EEF8}hundred {\c&H00D4EEF8}seventy {\c&H0034CDFF}kilometers
+Dialogue: 1,0:00:16.34,0:00:16.45,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}an {\c&H00D4EEF8}hour.
+Dialogue: 1,0:00:16.45,0:00:17.75,Cap,,0,0,0,,{\c&H00D4EEF8}an {\c&H0034CDFF}hour.
+Dialogue: 1,0:00:17.75,0:00:18.26,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}Faster {\c&H00D4EEF8}than {\c&H00D4EEF8}sound.
+Dialogue: 1,0:00:18.26,0:00:18.44,Cap,,0,0,0,,{\c&H00D4EEF8}Faster {\c&H0034CDFF}than {\c&H00D4EEF8}sound.
+Dialogue: 1,0:00:18.44,0:00:19.35,Cap,,0,0,0,,{\c&H00D4EEF8}Faster {\c&H00D4EEF8}than {\c&H0034CDFF}sound.
+Dialogue: 1,0:00:20.35,0:00:21.25,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}Meanwhile,
+Dialogue: 1,0:00:21.25,0:00:21.49,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}Earth {\c&H00D4EEF8}races {\c&H00D4EEF8}around
+Dialogue: 1,0:00:21.49,0:00:21.88,Cap,,0,0,0,,{\c&H00D4EEF8}Earth {\c&H0034CDFF}races {\c&H00D4EEF8}around
+Dialogue: 1,0:00:21.88,0:00:22.20,Cap,,0,0,0,,{\c&H00D4EEF8}Earth {\c&H00D4EEF8}races {\c&H0034CDFF}around
+Dialogue: 1,0:00:22.20,0:00:22.29,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}the {\c&H00D4EEF8}Sun {\c&H00D4EEF8}at
+Dialogue: 1,0:00:22.29,0:00:22.71,Cap,,0,0,0,,{\c&H00D4EEF8}the {\c&H0034CDFF}Sun {\c&H00D4EEF8}at
+Dialogue: 1,0:00:22.71,0:00:22.84,Cap,,0,0,0,,{\c&H00D4EEF8}the {\c&H00D4EEF8}Sun {\c&H0034CDFF}at
+Dialogue: 1,0:00:22.84,0:00:23.05,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}one {\c&H00D4EEF8}hundred {\c&H00D4EEF8}seven
+Dialogue: 1,0:00:23.05,0:00:23.38,Cap,,0,0,0,,{\c&H00D4EEF8}one {\c&H0034CDFF}hundred {\c&H00D4EEF8}seven
+Dialogue: 1,0:00:23.38,0:00:23.74,Cap,,0,0,0,,{\c&H00D4EEF8}one {\c&H00D4EEF8}hundred {\c&H0034CDFF}seven
+Dialogue: 1,0:00:23.74,0:00:24.16,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}thousand {\c&H00D4EEF8}kilometers
+Dialogue: 1,0:00:24.16,0:00:24.75,Cap,,0,0,0,,{\c&H00D4EEF8}thousand {\c&H0034CDFF}kilometers
+Dialogue: 1,0:00:24.75,0:00:24.86,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}an {\c&H00D4EEF8}hour.
+Dialogue: 1,0:00:24.86,0:00:26.15,Cap,,0,0,0,,{\c&H00D4EEF8}an {\c&H0034CDFF}hour.
+Dialogue: 1,0:00:26.15,0:00:26.46,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}That's {\c&H00D4EEF8}New {\c&H00D4EEF8}York
+Dialogue: 1,0:00:26.46,0:00:26.64,Cap,,0,0,0,,{\c&H00D4EEF8}That's {\c&H0034CDFF}New {\c&H00D4EEF8}York
+Dialogue: 1,0:00:26.64,0:00:26.94,Cap,,0,0,0,,{\c&H00D4EEF8}That's {\c&H00D4EEF8}New {\c&H0034CDFF}York
+Dialogue: 1,0:00:26.94,0:00:27.06,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}to {\c&H00D4EEF8}London {\c&H00D4EEF8}in
+Dialogue: 1,0:00:27.06,0:00:27.49,Cap,,0,0,0,,{\c&H00D4EEF8}to {\c&H0034CDFF}London {\c&H00D4EEF8}in
+Dialogue: 1,0:00:27.49,0:00:27.64,Cap,,0,0,0,,{\c&H00D4EEF8}to {\c&H00D4EEF8}London {\c&H0034CDFF}in
+Dialogue: 1,0:00:27.64,0:00:27.90,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}three {\c&H00D4EEF8}minutes.
+Dialogue: 1,0:00:27.90,0:00:28.79,Cap,,0,0,0,,{\c&H00D4EEF8}three {\c&H0034CDFF}minutes.
+Dialogue: 1,0:00:30.35,0:00:30.50,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}And {\c&H00D4EEF8}the {\c&H00D4EEF8}Sun
+Dialogue: 1,0:00:30.50,0:00:30.61,Cap,,0,0,0,,{\c&H00D4EEF8}And {\c&H0034CDFF}the {\c&H00D4EEF8}Sun
+Dialogue: 1,0:00:30.61,0:00:31.04,Cap,,0,0,0,,{\c&H00D4EEF8}And {\c&H00D4EEF8}the {\c&H0034CDFF}Sun
+Dialogue: 1,0:00:31.04,0:00:31.31,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}isn't {\c&H00D4EEF8}parked {\c&H00D4EEF8}either.
+Dialogue: 1,0:00:31.31,0:00:31.65,Cap,,0,0,0,,{\c&H00D4EEF8}isn't {\c&H0034CDFF}parked {\c&H00D4EEF8}either.
+Dialogue: 1,0:00:31.65,0:00:32.91,Cap,,0,0,0,,{\c&H00D4EEF8}isn't {\c&H00D4EEF8}parked {\c&H0034CDFF}either.
+Dialogue: 1,0:00:32.91,0:00:33.09,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}It {\c&H00D4EEF8}drags {\c&H00D4EEF8}us
+Dialogue: 1,0:00:33.09,0:00:33.52,Cap,,0,0,0,,{\c&H00D4EEF8}It {\c&H0034CDFF}drags {\c&H00D4EEF8}us
+Dialogue: 1,0:00:33.52,0:00:33.66,Cap,,0,0,0,,{\c&H00D4EEF8}It {\c&H00D4EEF8}drags {\c&H0034CDFF}us
+Dialogue: 1,0:00:33.66,0:00:34.01,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}around {\c&H00D4EEF8}the {\c&H00D4EEF8}Milky
+Dialogue: 1,0:00:34.01,0:00:34.08,Cap,,0,0,0,,{\c&H00D4EEF8}around {\c&H0034CDFF}the {\c&H00D4EEF8}Milky
+Dialogue: 1,0:00:34.08,0:00:34.50,Cap,,0,0,0,,{\c&H00D4EEF8}around {\c&H00D4EEF8}the {\c&H0034CDFF}Milky
+Dialogue: 1,0:00:34.50,0:00:34.84,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}Way {\c&H00D4EEF8}at {\c&H00D4EEF8}roughly
+Dialogue: 1,0:00:34.84,0:00:35.08,Cap,,0,0,0,,{\c&H00D4EEF8}Way {\c&H0034CDFF}at {\c&H00D4EEF8}roughly
+Dialogue: 1,0:00:35.08,0:00:35.46,Cap,,0,0,0,,{\c&H00D4EEF8}Way {\c&H00D4EEF8}at {\c&H0034CDFF}roughly
+Dialogue: 1,0:00:35.46,0:00:35.62,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}eight {\c&H00D4EEF8}hundred {\c&H00D4EEF8}thousand
+Dialogue: 1,0:00:35.62,0:00:35.96,Cap,,0,0,0,,{\c&H00D4EEF8}eight {\c&H0034CDFF}hundred {\c&H00D4EEF8}thousand
+Dialogue: 1,0:00:35.96,0:00:36.40,Cap,,0,0,0,,{\c&H00D4EEF8}eight {\c&H00D4EEF8}hundred {\c&H0034CDFF}thousand
+Dialogue: 1,0:00:36.40,0:00:36.99,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}kilometers {\c&H00D4EEF8}an {\c&H00D4EEF8}hour.
+Dialogue: 1,0:00:36.99,0:00:37.11,Cap,,0,0,0,,{\c&H00D4EEF8}kilometers {\c&H0034CDFF}an {\c&H00D4EEF8}hour.
+Dialogue: 1,0:00:37.11,0:00:37.90,Cap,,0,0,0,,{\c&H00D4EEF8}kilometers {\c&H00D4EEF8}an {\c&H0034CDFF}hour.
+Dialogue: 1,0:00:40.35,0:00:40.60,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}So {\c&H00D4EEF8}why {\c&H00D4EEF8}don't
+Dialogue: 1,0:00:40.60,0:00:40.77,Cap,,0,0,0,,{\c&H00D4EEF8}So {\c&H0034CDFF}why {\c&H00D4EEF8}don't
+Dialogue: 1,0:00:40.77,0:00:40.92,Cap,,0,0,0,,{\c&H00D4EEF8}So {\c&H00D4EEF8}why {\c&H0034CDFF}don't
+Dialogue: 1,0:00:40.92,0:00:41.04,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}you {\c&H00D4EEF8}feel {\c&H00D4EEF8}it?
+Dialogue: 1,0:00:41.04,0:00:41.31,Cap,,0,0,0,,{\c&H00D4EEF8}you {\c&H0034CDFF}feel {\c&H00D4EEF8}it?
+Dialogue: 1,0:00:41.31,0:00:42.38,Cap,,0,0,0,,{\c&H00D4EEF8}you {\c&H00D4EEF8}feel {\c&H0034CDFF}it?
+Dialogue: 1,0:00:42.38,0:00:42.74,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}Because {\c&H00D4EEF8}your {\c&H00D4EEF8}body
+Dialogue: 1,0:00:42.74,0:00:42.89,Cap,,0,0,0,,{\c&H00D4EEF8}Because {\c&H0034CDFF}your {\c&H00D4EEF8}body
+Dialogue: 1,0:00:42.89,0:00:43.25,Cap,,0,0,0,,{\c&H00D4EEF8}Because {\c&H00D4EEF8}your {\c&H0034CDFF}body
+Dialogue: 1,0:00:43.25,0:00:43.49,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}only {\c&H00D4EEF8}notices {\c&H00D4EEF8}changes
+Dialogue: 1,0:00:43.49,0:00:44.05,Cap,,0,0,0,,{\c&H00D4EEF8}only {\c&H0034CDFF}notices {\c&H00D4EEF8}changes
+Dialogue: 1,0:00:44.05,0:00:44.55,Cap,,0,0,0,,{\c&H00D4EEF8}only {\c&H00D4EEF8}notices {\c&H0034CDFF}changes
+Dialogue: 1,0:00:44.55,0:00:44.70,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}in {\c&H00D4EEF8}speed.
+Dialogue: 1,0:00:44.70,0:00:46.08,Cap,,0,0,0,,{\c&H00D4EEF8}in {\c&H0034CDFF}speed.
+Dialogue: 1,0:00:46.08,0:00:46.26,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}And {\c&H00D4EEF8}this {\c&H00D4EEF8}ride
+Dialogue: 1,0:00:46.26,0:00:46.50,Cap,,0,0,0,,{\c&H00D4EEF8}And {\c&H0034CDFF}this {\c&H00D4EEF8}ride
+Dialogue: 1,0:00:46.50,0:00:46.85,Cap,,0,0,0,,{\c&H00D4EEF8}And {\c&H00D4EEF8}this {\c&H0034CDFF}ride
+Dialogue: 1,0:00:46.85,0:00:47.00,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}is {\c&H00D4EEF8}almost {\c&H00D4EEF8}perfectly
+Dialogue: 1,0:00:47.00,0:00:47.40,Cap,,0,0,0,,{\c&H00D4EEF8}is {\c&H0034CDFF}almost {\c&H00D4EEF8}perfectly
+Dialogue: 1,0:00:47.40,0:00:47.89,Cap,,0,0,0,,{\c&H00D4EEF8}is {\c&H00D4EEF8}almost {\c&H0034CDFF}perfectly
+Dialogue: 1,0:00:47.89,0:00:48.74,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}smooth.
+Dialogue: 1,0:00:50.35,0:00:50.79,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}Measured {\c&H00D4EEF8}against {\c&H00D4EEF8}the
+Dialogue: 1,0:00:50.79,0:00:51.10,Cap,,0,0,0,,{\c&H00D4EEF8}Measured {\c&H0034CDFF}against {\c&H00D4EEF8}the
+Dialogue: 1,0:00:51.10,0:00:51.21,Cap,,0,0,0,,{\c&H00D4EEF8}Measured {\c&H00D4EEF8}against {\c&H0034CDFF}the
+Dialogue: 1,0:00:51.21,0:00:51.66,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}oldest {\c&H00D4EEF8}light {\c&H00D4EEF8}in
+Dialogue: 1,0:00:51.66,0:00:51.90,Cap,,0,0,0,,{\c&H00D4EEF8}oldest {\c&H0034CDFF}light {\c&H00D4EEF8}in
+Dialogue: 1,0:00:51.90,0:00:51.98,Cap,,0,0,0,,{\c&H00D4EEF8}oldest {\c&H00D4EEF8}light {\c&H0034CDFF}in
+Dialogue: 1,0:00:51.98,0:00:52.02,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}the {\c&H00D4EEF8}universe,
+Dialogue: 1,0:00:52.02,0:00:52.90,Cap,,0,0,0,,{\c&H00D4EEF8}the {\c&H0034CDFF}universe,
+Dialogue: 1,0:00:52.90,0:00:53.08,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}you've {\c&H00D4EEF8}traveled {\c&H00D4EEF8}twenty
+Dialogue: 1,0:00:53.08,0:00:53.49,Cap,,0,0,0,,{\c&H00D4EEF8}you've {\c&H0034CDFF}traveled {\c&H00D4EEF8}twenty
+Dialogue: 1,0:00:53.49,0:00:53.79,Cap,,0,0,0,,{\c&H00D4EEF8}you've {\c&H00D4EEF8}traveled {\c&H0034CDFF}twenty
+Dialogue: 1,0:00:53.79,0:00:54.24,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}thousand {\c&H00D4EEF8}kilometers
+Dialogue: 1,0:00:54.24,0:00:54.83,Cap,,0,0,0,,{\c&H00D4EEF8}thousand {\c&H0034CDFF}kilometers
+Dialogue: 1,0:00:54.83,0:00:55.09,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}since {\c&H00D4EEF8}this {\c&H00D4EEF8}video
+Dialogue: 1,0:00:55.09,0:00:55.29,Cap,,0,0,0,,{\c&H00D4EEF8}since {\c&H0034CDFF}this {\c&H00D4EEF8}video
+Dialogue: 1,0:00:55.29,0:00:55.62,Cap,,0,0,0,,{\c&H00D4EEF8}since {\c&H00D4EEF8}this {\c&H0034CDFF}video
+Dialogue: 1,0:00:55.62,0:00:57.00,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}began.
+Dialogue: 1,0:00:57.00,0:00:57.42,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H0034CDFF}Still {\c&H00D4EEF8}sitting {\c&H00D4EEF8}still?
+Dialogue: 1,0:00:57.42,0:00:57.77,Cap,,0,0,0,,{\c&H00D4EEF8}Still {\c&H0034CDFF}sitting {\c&H00D4EEF8}still?
+Dialogue: 1,0:00:57.77,0:00:58.56,Cap,,0,0,0,,{\c&H00D4EEF8}Still {\c&H00D4EEF8}sitting {\c&H0034CDFF}still?
