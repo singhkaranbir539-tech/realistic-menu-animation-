@@ -1,0 +1,8 @@
+node_modules/
+build/
+snaps/
+renders/
+scenes/.hyperframes/
+scenes/node_modules/
+sfx/*.wav
+__pycache__/

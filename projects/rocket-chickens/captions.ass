@@ -1,0 +1,183 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Special Elite,60,&H001F2430,&H001F2430,&H00CCE9F6,&H78081020,0,0,0,0,100,100,0,0,3,14,6,2,120,120,58,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.35,0:00:00.56,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}In {\c&H001F2430}June {\c&H001F2430}nineteen {\c&H001F2430}thirty-five,
+Dialogue: 1,0:00:00.56,0:00:00.86,Cap,,0,0,0,,{\c&H001F2430}In {\c&H001A42C3}June {\c&H001F2430}nineteen {\c&H001F2430}thirty-five,
+Dialogue: 1,0:00:00.86,0:00:01.30,Cap,,0,0,0,,{\c&H001F2430}In {\c&H001F2430}June {\c&H001A42C3}nineteen {\c&H001F2430}thirty-five,
+Dialogue: 1,0:00:01.30,0:00:02.19,Cap,,0,0,0,,{\c&H001F2430}In {\c&H001F2430}June {\c&H001F2430}nineteen {\c&H001A42C3}thirty-five,
+Dialogue: 1,0:00:02.19,0:00:02.24,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}a {\c&H001F2430}rocket {\c&H001F2430}lifted {\c&H001F2430}off {\c&H001F2430}from
+Dialogue: 1,0:00:02.24,0:00:02.62,Cap,,0,0,0,,{\c&H001F2430}a {\c&H001A42C3}rocket {\c&H001F2430}lifted {\c&H001F2430}off {\c&H001F2430}from
+Dialogue: 1,0:00:02.62,0:00:02.98,Cap,,0,0,0,,{\c&H001F2430}a {\c&H001F2430}rocket {\c&H001A42C3}lifted {\c&H001F2430}off {\c&H001F2430}from
+Dialogue: 1,0:00:02.98,0:00:03.16,Cap,,0,0,0,,{\c&H001F2430}a {\c&H001F2430}rocket {\c&H001F2430}lifted {\c&H001A42C3}off {\c&H001F2430}from
+Dialogue: 1,0:00:03.16,0:00:03.34,Cap,,0,0,0,,{\c&H001F2430}a {\c&H001F2430}rocket {\c&H001F2430}lifted {\c&H001F2430}off {\c&H001A42C3}from
+Dialogue: 1,0:00:03.34,0:00:03.40,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}a {\c&H001F2430}riverbank {\c&H001F2430}in {\c&H001F2430}India.
+Dialogue: 1,0:00:03.40,0:00:03.96,Cap,,0,0,0,,{\c&H001F2430}a {\c&H001A42C3}riverbank {\c&H001F2430}in {\c&H001F2430}India.
+Dialogue: 1,0:00:03.96,0:00:04.10,Cap,,0,0,0,,{\c&H001F2430}a {\c&H001F2430}riverbank {\c&H001A42C3}in {\c&H001F2430}India.
+Dialogue: 1,0:00:04.10,0:00:05.44,Cap,,0,0,0,,{\c&H001F2430}a {\c&H001F2430}riverbank {\c&H001F2430}in {\c&H001A42C3}India.
+Dialogue: 1,0:00:05.44,0:00:05.61,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}Its {\c&H001F2430}passengers {\c&H001F2430}were {\c&H001F2430}a {\c&H001F2430}rooster,
+Dialogue: 1,0:00:05.61,0:00:06.12,Cap,,0,0,0,,{\c&H001F2430}Its {\c&H001A42C3}passengers {\c&H001F2430}were {\c&H001F2430}a {\c&H001F2430}rooster,
+Dialogue: 1,0:00:06.12,0:00:06.29,Cap,,0,0,0,,{\c&H001F2430}Its {\c&H001F2430}passengers {\c&H001A42C3}were {\c&H001F2430}a {\c&H001F2430}rooster,
+Dialogue: 1,0:00:06.29,0:00:06.35,Cap,,0,0,0,,{\c&H001F2430}Its {\c&H001F2430}passengers {\c&H001F2430}were {\c&H001A42C3}a {\c&H001F2430}rooster,
+Dialogue: 1,0:00:06.35,0:00:06.96,Cap,,0,0,0,,{\c&H001F2430}Its {\c&H001F2430}passengers {\c&H001F2430}were {\c&H001F2430}a {\c&H001A42C3}rooster,
+Dialogue: 1,0:00:06.96,0:00:07.06,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}and {\c&H001F2430}a {\c&H001F2430}hen.
+Dialogue: 1,0:00:07.06,0:00:07.11,Cap,,0,0,0,,{\c&H001F2430}and {\c&H001A42C3}a {\c&H001F2430}hen.
+Dialogue: 1,0:00:07.11,0:00:07.91,Cap,,0,0,0,,{\c&H001F2430}and {\c&H001F2430}a {\c&H001A42C3}hen.
+Dialogue: 1,0:00:10.35,0:00:10.49,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}The {\c&H001F2430}man {\c&H001F2430}behind {\c&H001F2430}it {\c&H001F2430}was
+Dialogue: 1,0:00:10.49,0:00:10.76,Cap,,0,0,0,,{\c&H001F2430}The {\c&H001A42C3}man {\c&H001F2430}behind {\c&H001F2430}it {\c&H001F2430}was
+Dialogue: 1,0:00:10.76,0:00:11.16,Cap,,0,0,0,,{\c&H001F2430}The {\c&H001F2430}man {\c&H001A42C3}behind {\c&H001F2430}it {\c&H001F2430}was
+Dialogue: 1,0:00:11.16,0:00:11.25,Cap,,0,0,0,,{\c&H001F2430}The {\c&H001F2430}man {\c&H001F2430}behind {\c&H001A42C3}it {\c&H001F2430}was
+Dialogue: 1,0:00:11.25,0:00:11.40,Cap,,0,0,0,,{\c&H001F2430}The {\c&H001F2430}man {\c&H001F2430}behind {\c&H001F2430}it {\c&H001A42C3}was
+Dialogue: 1,0:00:11.40,0:00:11.80,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}Stephen {\c&H001F2430}Smith {\c&H001F2430}of {\c&H001F2430}Calcutta.
+Dialogue: 1,0:00:11.80,0:00:12.10,Cap,,0,0,0,,{\c&H001F2430}Stephen {\c&H001A42C3}Smith {\c&H001F2430}of {\c&H001F2430}Calcutta.
+Dialogue: 1,0:00:12.10,0:00:12.19,Cap,,0,0,0,,{\c&H001F2430}Stephen {\c&H001F2430}Smith {\c&H001A42C3}of {\c&H001F2430}Calcutta.
+Dialogue: 1,0:00:12.19,0:00:13.69,Cap,,0,0,0,,{\c&H001F2430}Stephen {\c&H001F2430}Smith {\c&H001F2430}of {\c&H001A42C3}Calcutta.
+Dialogue: 1,0:00:13.69,0:00:13.82,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}He {\c&H001F2430}had {\c&H001F2430}been {\c&H001F2430}a {\c&H001F2430}policeman,
+Dialogue: 1,0:00:13.82,0:00:13.94,Cap,,0,0,0,,{\c&H001F2430}He {\c&H001A42C3}had {\c&H001F2430}been {\c&H001F2430}a {\c&H001F2430}policeman,
+Dialogue: 1,0:00:13.94,0:00:14.07,Cap,,0,0,0,,{\c&H001F2430}He {\c&H001F2430}had {\c&H001A42C3}been {\c&H001F2430}a {\c&H001F2430}policeman,
+Dialogue: 1,0:00:14.07,0:00:14.14,Cap,,0,0,0,,{\c&H001F2430}He {\c&H001F2430}had {\c&H001F2430}been {\c&H001A42C3}a {\c&H001F2430}policeman,
+Dialogue: 1,0:00:14.14,0:00:14.82,Cap,,0,0,0,,{\c&H001F2430}He {\c&H001F2430}had {\c&H001F2430}been {\c&H001F2430}a {\c&H001A42C3}policeman,
+Dialogue: 1,0:00:14.82,0:00:14.88,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}a {\c&H001F2430}customs {\c&H001F2430}officer,
+Dialogue: 1,0:00:14.88,0:00:15.32,Cap,,0,0,0,,{\c&H001F2430}a {\c&H001A42C3}customs {\c&H001F2430}officer,
+Dialogue: 1,0:00:15.32,0:00:15.89,Cap,,0,0,0,,{\c&H001F2430}a {\c&H001F2430}customs {\c&H001A42C3}officer,
+Dialogue: 1,0:00:15.89,0:00:16.01,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}and {\c&H001F2430}a {\c&H001F2430}dentist.
+Dialogue: 1,0:00:16.01,0:00:16.09,Cap,,0,0,0,,{\c&H001F2430}and {\c&H001A42C3}a {\c&H001F2430}dentist.
+Dialogue: 1,0:00:16.09,0:00:17.02,Cap,,0,0,0,,{\c&H001F2430}and {\c&H001F2430}a {\c&H001A42C3}dentist.
+Dialogue: 1,0:00:18.35,0:00:18.50,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}But {\c&H001F2430}his {\c&H001F2430}real {\c&H001F2430}obsession {\c&H001F2430}was
+Dialogue: 1,0:00:18.50,0:00:18.69,Cap,,0,0,0,,{\c&H001F2430}But {\c&H001A42C3}his {\c&H001F2430}real {\c&H001F2430}obsession {\c&H001F2430}was
+Dialogue: 1,0:00:18.69,0:00:18.96,Cap,,0,0,0,,{\c&H001F2430}But {\c&H001F2430}his {\c&H001A42C3}real {\c&H001F2430}obsession {\c&H001F2430}was
+Dialogue: 1,0:00:18.96,0:00:19.46,Cap,,0,0,0,,{\c&H001F2430}But {\c&H001F2430}his {\c&H001F2430}real {\c&H001A42C3}obsession {\c&H001F2430}was
+Dialogue: 1,0:00:19.46,0:00:19.60,Cap,,0,0,0,,{\c&H001F2430}But {\c&H001F2430}his {\c&H001F2430}real {\c&H001F2430}obsession {\c&H001A42C3}was
+Dialogue: 1,0:00:19.60,0:00:19.71,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}the {\c&H001F2430}mail.
+Dialogue: 1,0:00:19.71,0:00:21.04,Cap,,0,0,0,,{\c&H001F2430}the {\c&H001A42C3}mail.
+Dialogue: 1,0:00:21.04,0:00:21.24,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}Where {\c&H001F2430}there {\c&H001F2430}was {\c&H001F2430}no {\c&H001F2430}bridge,
+Dialogue: 1,0:00:21.24,0:00:21.36,Cap,,0,0,0,,{\c&H001F2430}Where {\c&H001A42C3}there {\c&H001F2430}was {\c&H001F2430}no {\c&H001F2430}bridge,
+Dialogue: 1,0:00:21.36,0:00:21.55,Cap,,0,0,0,,{\c&H001F2430}Where {\c&H001F2430}there {\c&H001A42C3}was {\c&H001F2430}no {\c&H001F2430}bridge,
+Dialogue: 1,0:00:21.55,0:00:21.77,Cap,,0,0,0,,{\c&H001F2430}Where {\c&H001F2430}there {\c&H001F2430}was {\c&H001A42C3}no {\c&H001F2430}bridge,
+Dialogue: 1,0:00:21.77,0:00:22.35,Cap,,0,0,0,,{\c&H001F2430}Where {\c&H001F2430}there {\c&H001F2430}was {\c&H001F2430}no {\c&H001A42C3}bridge,
+Dialogue: 1,0:00:22.35,0:00:22.69,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}letters {\c&H001F2430}crossed {\c&H001F2430}rivers {\c&H001F2430}by {\c&H001F2430}boat.
+Dialogue: 1,0:00:22.69,0:00:23.02,Cap,,0,0,0,,{\c&H001F2430}letters {\c&H001A42C3}crossed {\c&H001F2430}rivers {\c&H001F2430}by {\c&H001F2430}boat.
+Dialogue: 1,0:00:23.02,0:00:23.32,Cap,,0,0,0,,{\c&H001F2430}letters {\c&H001F2430}crossed {\c&H001A42C3}rivers {\c&H001F2430}by {\c&H001F2430}boat.
+Dialogue: 1,0:00:23.32,0:00:23.51,Cap,,0,0,0,,{\c&H001F2430}letters {\c&H001F2430}crossed {\c&H001F2430}rivers {\c&H001A42C3}by {\c&H001F2430}boat.
+Dialogue: 1,0:00:23.51,0:00:24.86,Cap,,0,0,0,,{\c&H001F2430}letters {\c&H001F2430}crossed {\c&H001F2430}rivers {\c&H001F2430}by {\c&H001A42C3}boat.
+Dialogue: 1,0:00:24.86,0:00:25.24,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}Smith {\c&H001F2430}wanted {\c&H001F2430}them {\c&H001F2430}to {\c&H001F2430}cross
+Dialogue: 1,0:00:25.24,0:00:25.56,Cap,,0,0,0,,{\c&H001F2430}Smith {\c&H001A42C3}wanted {\c&H001F2430}them {\c&H001F2430}to {\c&H001F2430}cross
+Dialogue: 1,0:00:25.56,0:00:25.74,Cap,,0,0,0,,{\c&H001F2430}Smith {\c&H001F2430}wanted {\c&H001A42C3}them {\c&H001F2430}to {\c&H001F2430}cross
+Dialogue: 1,0:00:25.74,0:00:25.84,Cap,,0,0,0,,{\c&H001F2430}Smith {\c&H001F2430}wanted {\c&H001F2430}them {\c&H001A42C3}to {\c&H001F2430}cross
+Dialogue: 1,0:00:25.84,0:00:26.19,Cap,,0,0,0,,{\c&H001F2430}Smith {\c&H001F2430}wanted {\c&H001F2430}them {\c&H001F2430}to {\c&H001A42C3}cross
+Dialogue: 1,0:00:26.19,0:00:26.36,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}by {\c&H001F2430}rocket.
+Dialogue: 1,0:00:26.36,0:00:27.23,Cap,,0,0,0,,{\c&H001F2430}by {\c&H001A42C3}rocket.
+Dialogue: 1,0:00:28.35,0:00:28.54,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}His {\c&H001F2430}first {\c&H001F2430}attempt {\c&H001F2430}flew {\c&H001F2430}from
+Dialogue: 1,0:00:28.54,0:00:28.90,Cap,,0,0,0,,{\c&H001F2430}His {\c&H001A42C3}first {\c&H001F2430}attempt {\c&H001F2430}flew {\c&H001F2430}from
+Dialogue: 1,0:00:28.90,0:00:29.26,Cap,,0,0,0,,{\c&H001F2430}His {\c&H001F2430}first {\c&H001A42C3}attempt {\c&H001F2430}flew {\c&H001F2430}from
+Dialogue: 1,0:00:29.26,0:00:29.57,Cap,,0,0,0,,{\c&H001F2430}His {\c&H001F2430}first {\c&H001F2430}attempt {\c&H001A42C3}flew {\c&H001F2430}from
+Dialogue: 1,0:00:29.57,0:00:29.76,Cap,,0,0,0,,{\c&H001F2430}His {\c&H001F2430}first {\c&H001F2430}attempt {\c&H001F2430}flew {\c&H001A42C3}from
+Dialogue: 1,0:00:29.76,0:00:29.82,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}a {\c&H001F2430}ship {\c&H001F2430}toward {\c&H001F2430}a {\c&H001F2430}lighthouse.
+Dialogue: 1,0:00:29.82,0:00:30.11,Cap,,0,0,0,,{\c&H001F2430}a {\c&H001A42C3}ship {\c&H001F2430}toward {\c&H001F2430}a {\c&H001F2430}lighthouse.
+Dialogue: 1,0:00:30.11,0:00:30.48,Cap,,0,0,0,,{\c&H001F2430}a {\c&H001F2430}ship {\c&H001A42C3}toward {\c&H001F2430}a {\c&H001F2430}lighthouse.
+Dialogue: 1,0:00:30.48,0:00:30.54,Cap,,0,0,0,,{\c&H001F2430}a {\c&H001F2430}ship {\c&H001F2430}toward {\c&H001A42C3}a {\c&H001F2430}lighthouse.
+Dialogue: 1,0:00:30.54,0:00:32.16,Cap,,0,0,0,,{\c&H001F2430}a {\c&H001F2430}ship {\c&H001F2430}toward {\c&H001F2430}a {\c&H001A42C3}lighthouse.
+Dialogue: 1,0:00:32.16,0:00:32.33,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}It {\c&H001F2430}exploded {\c&H001F2430}in {\c&H001F2430}midair.
+Dialogue: 1,0:00:32.33,0:00:32.85,Cap,,0,0,0,,{\c&H001F2430}It {\c&H001A42C3}exploded {\c&H001F2430}in {\c&H001F2430}midair.
+Dialogue: 1,0:00:32.85,0:00:32.98,Cap,,0,0,0,,{\c&H001F2430}It {\c&H001F2430}exploded {\c&H001A42C3}in {\c&H001F2430}midair.
+Dialogue: 1,0:00:32.98,0:00:34.31,Cap,,0,0,0,,{\c&H001F2430}It {\c&H001F2430}exploded {\c&H001F2430}in {\c&H001A42C3}midair.
+Dialogue: 1,0:00:34.31,0:00:34.99,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}Somehow,
+Dialogue: 1,0:00:34.99,0:00:35.44,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}almost {\c&H001F2430}every {\c&H001F2430}letter {\c&H001F2430}survived.
+Dialogue: 1,0:00:35.44,0:00:35.70,Cap,,0,0,0,,{\c&H001F2430}almost {\c&H001A42C3}every {\c&H001F2430}letter {\c&H001F2430}survived.
+Dialogue: 1,0:00:35.70,0:00:36.00,Cap,,0,0,0,,{\c&H001F2430}almost {\c&H001F2430}every {\c&H001A42C3}letter {\c&H001F2430}survived.
+Dialogue: 1,0:00:36.00,0:00:37.02,Cap,,0,0,0,,{\c&H001F2430}almost {\c&H001F2430}every {\c&H001F2430}letter {\c&H001A42C3}survived.
+Dialogue: 1,0:00:38.35,0:00:38.54,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}So {\c&H001F2430}he {\c&H001F2430}kept {\c&H001F2430}going.
+Dialogue: 1,0:00:38.54,0:00:38.70,Cap,,0,0,0,,{\c&H001F2430}So {\c&H001A42C3}he {\c&H001F2430}kept {\c&H001F2430}going.
+Dialogue: 1,0:00:38.70,0:00:38.98,Cap,,0,0,0,,{\c&H001F2430}So {\c&H001F2430}he {\c&H001A42C3}kept {\c&H001F2430}going.
+Dialogue: 1,0:00:38.98,0:00:40.26,Cap,,0,0,0,,{\c&H001F2430}So {\c&H001F2430}he {\c&H001F2430}kept {\c&H001A42C3}going.
+Dialogue: 1,0:00:40.26,0:00:40.42,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}In {\c&H001F2430}the {\c&H001F2430}Himalayan {\c&H001F2430}kingdom {\c&H001F2430}of
+Dialogue: 1,0:00:40.42,0:00:40.52,Cap,,0,0,0,,{\c&H001F2430}In {\c&H001A42C3}the {\c&H001F2430}Himalayan {\c&H001F2430}kingdom {\c&H001F2430}of
+Dialogue: 1,0:00:40.52,0:00:41.09,Cap,,0,0,0,,{\c&H001F2430}In {\c&H001F2430}the {\c&H001A42C3}Himalayan {\c&H001F2430}kingdom {\c&H001F2430}of
+Dialogue: 1,0:00:41.09,0:00:41.45,Cap,,0,0,0,,{\c&H001F2430}In {\c&H001F2430}the {\c&H001F2430}Himalayan {\c&H001A42C3}kingdom {\c&H001F2430}of
+Dialogue: 1,0:00:41.45,0:00:41.54,Cap,,0,0,0,,{\c&H001F2430}In {\c&H001F2430}the {\c&H001F2430}Himalayan {\c&H001F2430}kingdom {\c&H001A42C3}of
+Dialogue: 1,0:00:41.54,0:00:42.14,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}Sikkim,
+Dialogue: 1,0:00:42.14,0:00:42.31,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}his {\c&H001F2430}rockets {\c&H001F2430}carried {\c&H001F2430}tea,
+Dialogue: 1,0:00:42.31,0:00:42.70,Cap,,0,0,0,,{\c&H001F2430}his {\c&H001A42C3}rockets {\c&H001F2430}carried {\c&H001F2430}tea,
+Dialogue: 1,0:00:42.70,0:00:43.06,Cap,,0,0,0,,{\c&H001F2430}his {\c&H001F2430}rockets {\c&H001A42C3}carried {\c&H001F2430}tea,
+Dialogue: 1,0:00:43.06,0:00:43.56,Cap,,0,0,0,,{\c&H001F2430}his {\c&H001F2430}rockets {\c&H001F2430}carried {\c&H001A42C3}tea,
+Dialogue: 1,0:00:43.56,0:00:44.09,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}sugar,
+Dialogue: 1,0:00:44.09,0:00:44.21,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}and {\c&H001F2430}cigarettes {\c&H001F2430}across {\c&H001F2430}a {\c&H001F2430}river.
+Dialogue: 1,0:00:44.21,0:00:44.75,Cap,,0,0,0,,{\c&H001F2430}and {\c&H001A42C3}cigarettes {\c&H001F2430}across {\c&H001F2430}a {\c&H001F2430}river.
+Dialogue: 1,0:00:44.75,0:00:45.10,Cap,,0,0,0,,{\c&H001F2430}and {\c&H001F2430}cigarettes {\c&H001A42C3}across {\c&H001F2430}a {\c&H001F2430}river.
+Dialogue: 1,0:00:45.10,0:00:45.17,Cap,,0,0,0,,{\c&H001F2430}and {\c&H001F2430}cigarettes {\c&H001F2430}across {\c&H001A42C3}a {\c&H001F2430}river.
+Dialogue: 1,0:00:45.17,0:00:45.88,Cap,,0,0,0,,{\c&H001F2430}and {\c&H001F2430}cigarettes {\c&H001F2430}across {\c&H001F2430}a {\c&H001A42C3}river.
+Dialogue: 1,0:00:48.35,0:00:48.59,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}Then {\c&H001F2430}came {\c&H001F2430}Adam {\c&H001F2430}and {\c&H001F2430}Eve.
+Dialogue: 1,0:00:48.59,0:00:48.89,Cap,,0,0,0,,{\c&H001F2430}Then {\c&H001A42C3}came {\c&H001F2430}Adam {\c&H001F2430}and {\c&H001F2430}Eve.
+Dialogue: 1,0:00:48.89,0:00:49.15,Cap,,0,0,0,,{\c&H001F2430}Then {\c&H001F2430}came {\c&H001A42C3}Adam {\c&H001F2430}and {\c&H001F2430}Eve.
+Dialogue: 1,0:00:49.15,0:00:49.27,Cap,,0,0,0,,{\c&H001F2430}Then {\c&H001F2430}came {\c&H001F2430}Adam {\c&H001A42C3}and {\c&H001F2430}Eve.
+Dialogue: 1,0:00:49.27,0:00:50.58,Cap,,0,0,0,,{\c&H001F2430}Then {\c&H001F2430}came {\c&H001F2430}Adam {\c&H001F2430}and {\c&H001A42C3}Eve.
+Dialogue: 1,0:00:50.58,0:00:50.96,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}Loaded {\c&H001F2430}in {\c&H001F2430}with {\c&H001F2430}one {\c&H001F2430}hundred
+Dialogue: 1,0:00:50.96,0:00:51.10,Cap,,0,0,0,,{\c&H001F2430}Loaded {\c&H001A42C3}in {\c&H001F2430}with {\c&H001F2430}one {\c&H001F2430}hundred
+Dialogue: 1,0:00:51.10,0:00:51.26,Cap,,0,0,0,,{\c&H001F2430}Loaded {\c&H001F2430}in {\c&H001A42C3}with {\c&H001F2430}one {\c&H001F2430}hundred
+Dialogue: 1,0:00:51.26,0:00:51.51,Cap,,0,0,0,,{\c&H001F2430}Loaded {\c&H001F2430}in {\c&H001F2430}with {\c&H001A42C3}one {\c&H001F2430}hundred
+Dialogue: 1,0:00:51.51,0:00:51.83,Cap,,0,0,0,,{\c&H001F2430}Loaded {\c&H001F2430}in {\c&H001F2430}with {\c&H001F2430}one {\c&H001A42C3}hundred
+Dialogue: 1,0:00:51.83,0:00:52.30,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}eighty-nine {\c&H001F2430}letters,
+Dialogue: 1,0:00:52.30,0:00:52.96,Cap,,0,0,0,,{\c&H001F2430}eighty-nine {\c&H001A42C3}letters,
+Dialogue: 1,0:00:52.96,0:00:53.09,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}the {\c&H001F2430}two {\c&H001F2430}birds {\c&H001F2430}were {\c&H001F2430}fired
+Dialogue: 1,0:00:53.09,0:00:53.33,Cap,,0,0,0,,{\c&H001F2430}the {\c&H001A42C3}two {\c&H001F2430}birds {\c&H001F2430}were {\c&H001F2430}fired
+Dialogue: 1,0:00:53.33,0:00:53.71,Cap,,0,0,0,,{\c&H001F2430}the {\c&H001F2430}two {\c&H001A42C3}birds {\c&H001F2430}were {\c&H001F2430}fired
+Dialogue: 1,0:00:53.71,0:00:53.83,Cap,,0,0,0,,{\c&H001F2430}the {\c&H001F2430}two {\c&H001F2430}birds {\c&H001A42C3}were {\c&H001F2430}fired
+Dialogue: 1,0:00:53.83,0:00:54.20,Cap,,0,0,0,,{\c&H001F2430}the {\c&H001F2430}two {\c&H001F2430}birds {\c&H001F2430}were {\c&H001A42C3}fired
+Dialogue: 1,0:00:54.20,0:00:54.51,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}across {\c&H001F2430}the {\c&H001F2430}Damodar {\c&H001F2430}River.
+Dialogue: 1,0:00:54.51,0:00:54.61,Cap,,0,0,0,,{\c&H001F2430}across {\c&H001A42C3}the {\c&H001F2430}Damodar {\c&H001F2430}River.
+Dialogue: 1,0:00:54.61,0:00:55.02,Cap,,0,0,0,,{\c&H001F2430}across {\c&H001F2430}the {\c&H001A42C3}Damodar {\c&H001F2430}River.
+Dialogue: 1,0:00:55.02,0:00:55.76,Cap,,0,0,0,,{\c&H001F2430}across {\c&H001F2430}the {\c&H001F2430}Damodar {\c&H001A42C3}River.
+Dialogue: 1,0:00:58.35,0:00:58.52,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}And {\c&H001F2430}both {\c&H001F2430}of {\c&H001F2430}them {\c&H001F2430}survived.
+Dialogue: 1,0:00:58.52,0:00:58.77,Cap,,0,0,0,,{\c&H001F2430}And {\c&H001A42C3}both {\c&H001F2430}of {\c&H001F2430}them {\c&H001F2430}survived.
+Dialogue: 1,0:00:58.77,0:00:58.86,Cap,,0,0,0,,{\c&H001F2430}And {\c&H001F2430}both {\c&H001A42C3}of {\c&H001F2430}them {\c&H001F2430}survived.
+Dialogue: 1,0:00:58.86,0:00:59.04,Cap,,0,0,0,,{\c&H001F2430}And {\c&H001F2430}both {\c&H001F2430}of {\c&H001A42C3}them {\c&H001F2430}survived.
+Dialogue: 1,0:00:59.04,0:01:00.59,Cap,,0,0,0,,{\c&H001F2430}And {\c&H001F2430}both {\c&H001F2430}of {\c&H001F2430}them {\c&H001A42C3}survived.
+Dialogue: 1,0:01:00.59,0:01:00.74,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}The {\c&H001F2430}birds {\c&H001F2430}reportedly {\c&H001F2430}lived {\c&H001F2430}out
+Dialogue: 1,0:01:00.74,0:01:01.10,Cap,,0,0,0,,{\c&H001F2430}The {\c&H001A42C3}birds {\c&H001F2430}reportedly {\c&H001F2430}lived {\c&H001F2430}out
+Dialogue: 1,0:01:01.10,0:01:01.71,Cap,,0,0,0,,{\c&H001F2430}The {\c&H001F2430}birds {\c&H001A42C3}reportedly {\c&H001F2430}lived {\c&H001F2430}out
+Dialogue: 1,0:01:01.71,0:01:01.98,Cap,,0,0,0,,{\c&H001F2430}The {\c&H001F2430}birds {\c&H001F2430}reportedly {\c&H001A42C3}lived {\c&H001F2430}out
+Dialogue: 1,0:01:01.98,0:01:02.16,Cap,,0,0,0,,{\c&H001F2430}The {\c&H001F2430}birds {\c&H001F2430}reportedly {\c&H001F2430}lived {\c&H001A42C3}out
+Dialogue: 1,0:01:02.16,0:01:02.34,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}their {\c&H001F2430}days {\c&H001F2430}in {\c&H001F2430}a {\c&H001F2430}private
+Dialogue: 1,0:01:02.34,0:01:02.67,Cap,,0,0,0,,{\c&H001F2430}their {\c&H001A42C3}days {\c&H001F2430}in {\c&H001F2430}a {\c&H001F2430}private
+Dialogue: 1,0:01:02.67,0:01:02.79,Cap,,0,0,0,,{\c&H001F2430}their {\c&H001F2430}days {\c&H001A42C3}in {\c&H001F2430}a {\c&H001F2430}private
+Dialogue: 1,0:01:02.79,0:01:02.86,Cap,,0,0,0,,{\c&H001F2430}their {\c&H001F2430}days {\c&H001F2430}in {\c&H001A42C3}a {\c&H001F2430}private
+Dialogue: 1,0:01:02.86,0:01:03.31,Cap,,0,0,0,,{\c&H001F2430}their {\c&H001F2430}days {\c&H001F2430}in {\c&H001F2430}a {\c&H001A42C3}private
+Dialogue: 1,0:01:03.31,0:01:03.58,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}zoo {\c&H001F2430}in {\c&H001F2430}Calcutta,
+Dialogue: 1,0:01:03.58,0:01:03.73,Cap,,0,0,0,,{\c&H001F2430}zoo {\c&H001A42C3}in {\c&H001F2430}Calcutta,
+Dialogue: 1,0:01:03.73,0:01:04.49,Cap,,0,0,0,,{\c&H001F2430}zoo {\c&H001F2430}in {\c&H001A42C3}Calcutta,
+Dialogue: 1,0:01:04.49,0:01:04.89,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}safely {\c&H001F2430}on {\c&H001F2430}the {\c&H001F2430}ground.
+Dialogue: 1,0:01:04.89,0:01:05.03,Cap,,0,0,0,,{\c&H001F2430}safely {\c&H001A42C3}on {\c&H001F2430}the {\c&H001F2430}ground.
+Dialogue: 1,0:01:05.03,0:01:05.11,Cap,,0,0,0,,{\c&H001F2430}safely {\c&H001F2430}on {\c&H001A42C3}the {\c&H001F2430}ground.
+Dialogue: 1,0:01:05.11,0:01:05.95,Cap,,0,0,0,,{\c&H001F2430}safely {\c&H001F2430}on {\c&H001F2430}the {\c&H001A42C3}ground.
+Dialogue: 1,0:01:06.35,0:01:06.74,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}Smith {\c&H001F2430}launched {\c&H001F2430}around {\c&H001F2430}two {\c&H001F2430}hundred
+Dialogue: 1,0:01:06.74,0:01:07.06,Cap,,0,0,0,,{\c&H001F2430}Smith {\c&H001A42C3}launched {\c&H001F2430}around {\c&H001F2430}two {\c&H001F2430}hundred
+Dialogue: 1,0:01:07.06,0:01:07.42,Cap,,0,0,0,,{\c&H001F2430}Smith {\c&H001F2430}launched {\c&H001A42C3}around {\c&H001F2430}two {\c&H001F2430}hundred
+Dialogue: 1,0:01:07.42,0:01:07.64,Cap,,0,0,0,,{\c&H001F2430}Smith {\c&H001F2430}launched {\c&H001F2430}around {\c&H001A42C3}two {\c&H001F2430}hundred
+Dialogue: 1,0:01:07.64,0:01:07.99,Cap,,0,0,0,,{\c&H001F2430}Smith {\c&H001F2430}launched {\c&H001F2430}around {\c&H001F2430}two {\c&H001A42C3}hundred
+Dialogue: 1,0:01:07.99,0:01:08.40,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}seventy {\c&H001F2430}rockets.
+Dialogue: 1,0:01:08.40,0:01:09.85,Cap,,0,0,0,,{\c&H001F2430}seventy {\c&H001A42C3}rockets.
+Dialogue: 1,0:01:09.85,0:01:10.24,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}Rocket {\c&H001F2430}mail {\c&H001F2430}never {\c&H001F2430}caught {\c&H001F2430}on.
+Dialogue: 1,0:01:10.24,0:01:10.51,Cap,,0,0,0,,{\c&H001F2430}Rocket {\c&H001A42C3}mail {\c&H001F2430}never {\c&H001F2430}caught {\c&H001F2430}on.
+Dialogue: 1,0:01:10.51,0:01:10.76,Cap,,0,0,0,,{\c&H001F2430}Rocket {\c&H001F2430}mail {\c&H001A42C3}never {\c&H001F2430}caught {\c&H001F2430}on.
+Dialogue: 1,0:01:10.76,0:01:11.08,Cap,,0,0,0,,{\c&H001F2430}Rocket {\c&H001F2430}mail {\c&H001F2430}never {\c&H001A42C3}caught {\c&H001F2430}on.
+Dialogue: 1,0:01:11.08,0:01:12.25,Cap,,0,0,0,,{\c&H001F2430}Rocket {\c&H001F2430}mail {\c&H001F2430}never {\c&H001F2430}caught {\c&H001A42C3}on.
+Dialogue: 1,0:01:12.25,0:01:12.45,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}But {\c&H001F2430}rockets {\c&H001F2430}do {\c&H001F2430}carry {\c&H001F2430}passengers
+Dialogue: 1,0:01:12.45,0:01:12.86,Cap,,0,0,0,,{\c&H001F2430}But {\c&H001A42C3}rockets {\c&H001F2430}do {\c&H001F2430}carry {\c&H001F2430}passengers
+Dialogue: 1,0:01:12.86,0:01:13.03,Cap,,0,0,0,,{\c&H001F2430}But {\c&H001F2430}rockets {\c&H001A42C3}do {\c&H001F2430}carry {\c&H001F2430}passengers
+Dialogue: 1,0:01:13.03,0:01:13.35,Cap,,0,0,0,,{\c&H001F2430}But {\c&H001F2430}rockets {\c&H001F2430}do {\c&H001A42C3}carry {\c&H001F2430}passengers
+Dialogue: 1,0:01:13.35,0:01:13.92,Cap,,0,0,0,,{\c&H001F2430}But {\c&H001F2430}rockets {\c&H001F2430}do {\c&H001F2430}carry {\c&H001A42C3}passengers
+Dialogue: 1,0:01:13.92,0:01:15.19,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}now.
+Dialogue: 1,0:01:15.19,0:01:15.33,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}The {\c&H001F2430}chickens {\c&H001F2430}just {\c&H001F2430}went {\c&H001F2430}first.
+Dialogue: 1,0:01:15.33,0:01:15.76,Cap,,0,0,0,,{\c&H001F2430}The {\c&H001A42C3}chickens {\c&H001F2430}just {\c&H001F2430}went {\c&H001F2430}first.
+Dialogue: 1,0:01:15.76,0:01:16.06,Cap,,0,0,0,,{\c&H001F2430}The {\c&H001F2430}chickens {\c&H001A42C3}just {\c&H001F2430}went {\c&H001F2430}first.
+Dialogue: 1,0:01:16.06,0:01:16.33,Cap,,0,0,0,,{\c&H001F2430}The {\c&H001F2430}chickens {\c&H001F2430}just {\c&H001A42C3}went {\c&H001F2430}first.
+Dialogue: 1,0:01:16.33,0:01:17.22,Cap,,0,0,0,,{\c&H001F2430}The {\c&H001F2430}chickens {\c&H001F2430}just {\c&H001F2430}went {\c&H001A42C3}first.
