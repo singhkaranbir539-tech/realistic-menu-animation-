@@ -14,5 +14,5 @@ tl.to(cam, Object.assign(K.cam(540, mk(3) - 40, 1), { duration: 0.42, ease: "pow
 tl.fromTo("#mo", { scale: 1 }, { scale: 1.9, duration: 0.2, yoyo: true, repeat: 1, ease: "power2.out" }, 5.35);
 tl.to(cam, Object.assign(K.cam(540, MY, 3.1), { duration: 0.8, ease: "power3.inOut" }), 6.05); tl.to("#m1", { opacity: 0, duration: 0.3 }, 6.1); tl.to("#mo", { x: 170, duration: 0.7, ease: "power2.inOut" }, 6.05);
 tl.to("#mo", { x: 310, duration: 1.15, ease: "sine.inOut" }, 6.85); tl.to("#mo", { filter: "brightness(.38)", duration: 0.75, ease: "none" }, 7.05);
-tl.set("#mr", { opacity: 0 }, 0); tl.set("#rh", { opacity: 0 }, 0); tl.to("#mr", { opacity: 1, duration: 0.25 }, 8.3); tl.fromTo("#mr", { scale: 1 }, { scale: 1.55, duration: 0.3, ease: "back.out(2.5)" }, 8.55); tl.fromTo("#rh", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.35, ease: "power2.out", immediateRender: false }, 8.45);
-K.tag(tl, "#t5", 8.6, -3); tl.to(cam, Object.assign(K.cam(540, MY, 3.5), { duration: 1.2, ease: "none" }), 8.0); K.blurOut(tl, cam, 9.25, 0.25);
+tl.set("#mr", { opacity: 0 }, 0); tl.set("#rh", { opacity: 0 }, 0); tl.to("#mr", { opacity: 1, duration: 0.2 }, 8.12); tl.fromTo("#mr", { scale: 1 }, { scale: 1.55, duration: 0.3, ease: "back.out(2.5)" }, 8.25); tl.fromTo("#rh", { opacity: 0, scale: 0.4 }, { opacity: 1, scale: 1, duration: 0.35, ease: "power2.out", immediateRender: false }, 8.22);
+K.tag(tl, "#t5", 8.42, -3); tl.to(cam, Object.assign(K.cam(540, MY, 3.5), { duration: 1.2, ease: "none" }), 8.0); K.blurOut(tl, cam, 9.34, 0.16);
