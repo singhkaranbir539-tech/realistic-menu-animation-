@@ -11,28 +11,29 @@ Style: Cap,Special Elite,60,&H001F2430,&H001F2430,&H00CCE9F6,&H78081020,0,0,0,0,
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 1,0:00:00.35,0:00:00.53,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}For {\c&H001F2430}half {\c&H001F2430}a {\c&H001F2430}century {\c&H001F2430}two
-Dialogue: 1,0:00:00.53,0:00:00.82,Cap,,0,0,0,,{\c&H001F2430}For {\c&H001A42C3}half {\c&H001F2430}a {\c&H001F2430}century {\c&H001F2430}two
-Dialogue: 1,0:00:00.82,0:00:00.90,Cap,,0,0,0,,{\c&H001F2430}For {\c&H001F2430}half {\c&H001A42C3}a {\c&H001F2430}century {\c&H001F2430}two
-Dialogue: 1,0:00:00.90,0:00:01.54,Cap,,0,0,0,,{\c&H001F2430}For {\c&H001F2430}half {\c&H001F2430}a {\c&H001A42C3}century {\c&H001F2430}two
-Dialogue: 1,0:00:01.54,0:00:01.74,Cap,,0,0,0,,{\c&H001F2430}For {\c&H001F2430}half {\c&H001F2430}a {\c&H001F2430}century {\c&H001A42C3}two
-Dialogue: 1,0:00:01.74,0:00:02.09,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}clocks {\c&H001F2430}stared {\c&H001F2430}at {\c&H001F2430}each {\c&H001F2430}other
-Dialogue: 1,0:00:02.09,0:00:02.42,Cap,,0,0,0,,{\c&H001F2430}clocks {\c&H001A42C3}stared {\c&H001F2430}at {\c&H001F2430}each {\c&H001F2430}other
-Dialogue: 1,0:00:02.42,0:00:02.54,Cap,,0,0,0,,{\c&H001F2430}clocks {\c&H001F2430}stared {\c&H001A42C3}at {\c&H001F2430}each {\c&H001F2430}other
-Dialogue: 1,0:00:02.54,0:00:02.75,Cap,,0,0,0,,{\c&H001F2430}clocks {\c&H001F2430}stared {\c&H001F2430}at {\c&H001A42C3}each {\c&H001F2430}other
-Dialogue: 1,0:00:02.75,0:00:03.00,Cap,,0,0,0,,{\c&H001F2430}clocks {\c&H001F2430}stared {\c&H001F2430}at {\c&H001F2430}each {\c&H001A42C3}other
-Dialogue: 1,0:00:03.00,0:00:03.38,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}across {\c&H001F2430}one {\c&H001F2430}Bombay square {\c&H001F2430}And {\c&H001F2430}they
-Dialogue: 1,0:00:03.38,0:00:03.64,Cap,,0,0,0,,{\c&H001F2430}across {\c&H001A42C3}one {\c&H001F2430}Bombay square {\c&H001F2430}And {\c&H001F2430}they
-Dialogue: 1,0:00:03.64,0:00:05.36,Cap,,0,0,0,,{\c&H001F2430}across {\c&H001F2430}one {\c&H001A42C3}Bombay square {\c&H001F2430}And {\c&H001F2430}they
-Dialogue: 1,0:00:05.36,0:00:05.50,Cap,,0,0,0,,{\c&H001F2430}across {\c&H001F2430}one {\c&H001F2430}Bombay square {\c&H001A42C3}And {\c&H001F2430}they
-Dialogue: 1,0:00:05.50,0:00:05.66,Cap,,0,0,0,,{\c&H001F2430}across {\c&H001F2430}one {\c&H001F2430}Bombay square {\c&H001F2430}And {\c&H001A42C3}they
-Dialogue: 1,0:00:05.66,0:00:06.04,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}never {\c&H001F2430}agreed {\c&H001F2430}They {\c&H001F2430}were {\c&H001F2430}thirty-nine
-Dialogue: 1,0:00:06.04,0:00:07.45,Cap,,0,0,0,,{\c&H001F2430}never {\c&H001A42C3}agreed {\c&H001F2430}They {\c&H001F2430}were {\c&H001F2430}thirty-nine
-Dialogue: 1,0:00:07.45,0:00:07.61,Cap,,0,0,0,,{\c&H001F2430}never {\c&H001F2430}agreed {\c&H001A42C3}They {\c&H001F2430}were {\c&H001F2430}thirty-nine
-Dialogue: 1,0:00:07.61,0:00:07.74,Cap,,0,0,0,,{\c&H001F2430}never {\c&H001F2430}agreed {\c&H001F2430}They {\c&H001A42C3}were {\c&H001F2430}thirty-nine
-Dialogue: 1,0:00:07.74,0:00:08.39,Cap,,0,0,0,,{\c&H001F2430}never {\c&H001F2430}agreed {\c&H001F2430}They {\c&H001F2430}were {\c&H001A42C3}thirty-nine
-Dialogue: 1,0:00:08.39,0:00:08.70,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}minutes {\c&H001F2430}apart
-Dialogue: 1,0:00:08.70,0:00:09.56,Cap,,0,0,0,,{\c&H001F2430}minutes {\c&H001A42C3}apart
+Dialogue: 1,0:00:00.35,0:00:00.53,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}For {\c&H001F2430}half {\c&H001F2430}a {\c&H001F2430}century,
+Dialogue: 1,0:00:00.53,0:00:00.82,Cap,,0,0,0,,{\c&H001F2430}For {\c&H001A42C3}half {\c&H001F2430}a {\c&H001F2430}century,
+Dialogue: 1,0:00:00.82,0:00:00.90,Cap,,0,0,0,,{\c&H001F2430}For {\c&H001F2430}half {\c&H001A42C3}a {\c&H001F2430}century,
+Dialogue: 1,0:00:00.90,0:00:01.54,Cap,,0,0,0,,{\c&H001F2430}For {\c&H001F2430}half {\c&H001F2430}a {\c&H001A42C3}century,
+Dialogue: 1,0:00:01.54,0:00:01.74,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}two {\c&H001F2430}clocks {\c&H001F2430}stared {\c&H001F2430}at {\c&H001F2430}each
+Dialogue: 1,0:00:01.74,0:00:02.09,Cap,,0,0,0,,{\c&H001F2430}two {\c&H001A42C3}clocks {\c&H001F2430}stared {\c&H001F2430}at {\c&H001F2430}each
+Dialogue: 1,0:00:02.09,0:00:02.42,Cap,,0,0,0,,{\c&H001F2430}two {\c&H001F2430}clocks {\c&H001A42C3}stared {\c&H001F2430}at {\c&H001F2430}each
+Dialogue: 1,0:00:02.42,0:00:02.54,Cap,,0,0,0,,{\c&H001F2430}two {\c&H001F2430}clocks {\c&H001F2430}stared {\c&H001A42C3}at {\c&H001F2430}each
+Dialogue: 1,0:00:02.54,0:00:02.75,Cap,,0,0,0,,{\c&H001F2430}two {\c&H001F2430}clocks {\c&H001F2430}stared {\c&H001F2430}at {\c&H001A42C3}each
+Dialogue: 1,0:00:02.75,0:00:03.00,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}other {\c&H001F2430}across {\c&H001F2430}one {\c&H001F2430}Bombay {\c&H001F2430}square.
+Dialogue: 1,0:00:03.00,0:00:03.38,Cap,,0,0,0,,{\c&H001F2430}other {\c&H001A42C3}across {\c&H001F2430}one {\c&H001F2430}Bombay {\c&H001F2430}square.
+Dialogue: 1,0:00:03.38,0:00:03.64,Cap,,0,0,0,,{\c&H001F2430}other {\c&H001F2430}across {\c&H001A42C3}one {\c&H001F2430}Bombay {\c&H001F2430}square.
+Dialogue: 1,0:00:03.64,0:00:04.06,Cap,,0,0,0,,{\c&H001F2430}other {\c&H001F2430}across {\c&H001F2430}one {\c&H001A42C3}Bombay {\c&H001F2430}square.
+Dialogue: 1,0:00:04.06,0:00:05.36,Cap,,0,0,0,,{\c&H001F2430}other {\c&H001F2430}across {\c&H001F2430}one {\c&H001F2430}Bombay {\c&H001A42C3}square.
+Dialogue: 1,0:00:05.36,0:00:05.50,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}And {\c&H001F2430}they {\c&H001F2430}never {\c&H001F2430}agreed.
+Dialogue: 1,0:00:05.50,0:00:05.66,Cap,,0,0,0,,{\c&H001F2430}And {\c&H001A42C3}they {\c&H001F2430}never {\c&H001F2430}agreed.
+Dialogue: 1,0:00:05.66,0:00:06.04,Cap,,0,0,0,,{\c&H001F2430}And {\c&H001F2430}they {\c&H001A42C3}never {\c&H001F2430}agreed.
+Dialogue: 1,0:00:06.04,0:00:07.45,Cap,,0,0,0,,{\c&H001F2430}And {\c&H001F2430}they {\c&H001F2430}never {\c&H001A42C3}agreed.
+Dialogue: 1,0:00:07.45,0:00:07.61,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}They {\c&H001F2430}were {\c&H001F2430}thirty-nine {\c&H001F2430}minutes {\c&H001F2430}apart.
+Dialogue: 1,0:00:07.61,0:00:07.74,Cap,,0,0,0,,{\c&H001F2430}They {\c&H001A42C3}were {\c&H001F2430}thirty-nine {\c&H001F2430}minutes {\c&H001F2430}apart.
+Dialogue: 1,0:00:07.74,0:00:08.39,Cap,,0,0,0,,{\c&H001F2430}They {\c&H001F2430}were {\c&H001A42C3}thirty-nine {\c&H001F2430}minutes {\c&H001F2430}apart.
+Dialogue: 1,0:00:08.39,0:00:08.70,Cap,,0,0,0,,{\c&H001F2430}They {\c&H001F2430}were {\c&H001F2430}thirty-nine {\c&H001A42C3}minutes {\c&H001F2430}apart.
+Dialogue: 1,0:00:08.70,0:00:09.56,Cap,,0,0,0,,{\c&H001F2430}They {\c&H001F2430}were {\c&H001F2430}thirty-nine {\c&H001F2430}minutes {\c&H001A42C3}apart.
 Dialogue: 1,0:00:10.35,0:00:10.50,Cap,,0,0,0,,{\fscx104\fscy104\t(0,90,\fscx100\fscy100)}{\c&H001A42C3}The {\c&H001F2430}British {\c&H001F2430}wanted {\c&H001F2430}one {\c&H001F2430}time
 Dialogue: 1,0:00:10.50,0:00:10.82,Cap,,0,0,0,,{\c&H001F2430}The {\c&H001A42C3}British {\c&H001F2430}wanted {\c&H001F2430}one {\c&H001F2430}time
 Dialogue: 1,0:00:10.82,0:00:11.16,Cap,,0,0,0,,{\c&H001F2430}The {\c&H001F2430}British {\c&H001A42C3}wanted {\c&H001F2430}one {\c&H001F2430}time

@@ -39,6 +39,7 @@ def main():
     for n in range(1, len(DUR) + 1):
         base = START[n - 1] + DELAY
         words = WORDS[str(n)]["words"]
+        words = [dict(w=p, t=w["t"] + w["d"] * i / len(w["w"].split()), d=w["d"] / len(w["w"].split())) for w in words for i, p in enumerate(w["w"].split())]   # the voice service sometimes merges two words
         tokens = LINES[n - 1].split()
         if len(tokens) != len(words):
             tokens = [w["w"] for w in words]
