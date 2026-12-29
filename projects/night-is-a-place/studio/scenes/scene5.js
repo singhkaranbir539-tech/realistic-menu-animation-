@@ -1,0 +1,24 @@
+// "But Concorde was faster. Some flights left London after sunset, and passengers watched the sun come back up. In the west."
+const cam = "#cam";
+K.under(K.sky("bn", "bg_night.jpg") + '<div id="st"></div>' + K.sky("bp", "bg_dusk.jpg") + K.sky("bd", "bg_day.jpg")); K.stars("#st", 70, -60, -60, 1200, 1300, 33);
+K.html(cam, K.halo("gl", 280, 900, 1500, "rgba(255,170,60,.9)") + '<div id="ry"><svg class="ink" style="left:0;top:0" width="1080" height="1920"><g id="rg" stroke="#ff3f66" stroke-width="20" stroke-linecap="round">' + Array.from({ length: 20 }, function (_, i) { const a = (i * Math.PI) / 10, r1 = i % 2 ? 360 : 410; return '<line x1="' + (280 + Math.cos(a) * 300) + '" y1="' + (900 + Math.sin(a) * 300) + '" x2="' + (280 + Math.cos(a) * r1) + '" y2="' + (900 + Math.sin(a) * r1) + '"/>'; }).join("") + "</g></svg></div>" + K.at("sun", "sun.png", 280, 900, 520, 0, "shadow-lg") + K.band("ct", "city.png", -500, 850, 1750) +
+  '<div id="cl">' + K.band("sea", "band_blue.png", -500, 1130, 2100) + [0, 1, 2, 3, 4].map(function (i) { return K.at("c" + i, "cloud_" + (i % 3) + ".png", -60 + i * 300, 1160 + (i % 2) * 70, 460); }).join("") + "</div>" +
+  '<div id="ln" style="position:absolute;left:0;top:0"></div><div id="cw" class="pin" style="left:90px;top:560px;width:900px;height:296px"><div style="transform:scaleX(-1);width:100%;height:100%">' + K.at("co", "concorde.png", 450, 148, 900, 0, "shadow-lg") + "</div></div>");
+K.html(".grade", K.box("pa", K.sky("b0", "bg_day.jpg") + '<div id="l2" style="position:absolute;left:0;top:0"></div><div id="nw" class="pin shadow-lg" style="left:0;top:-190px;width:1500px;height:2300px"><img src="assets/sh_night.png"/></div><div id="bx" class="pin" style="left:0;top:0;width:1080px;height:1920px"><div style="transform:scaleX(-1);width:100%;height:100%">' + K.at("c9", "concorde.png", 540, 870, 1180, 0, "shadow-lg") + "</div></div>", "overflow:hidden") +
+  K.text("t1", "", 300, 124, "CONCORDE") + K.text("t2", "sun", 1180, 130, "MACH 2") + K.text("t3", "cream", 270, 92, "LONDON") + K.text("t4", "", 400, 72, "AFTER SUNSET") + K.text("t5", "", 200, 100, "SUNRISE?!") + K.text("t6", "navy", 330, 108, "IN THE WEST"));
+// panel A: the jet beats the edge of night
+tl.fromTo("#nw", { x: 560 }, { x: 760, duration: 1.3, ease: "power1.out" }, 0); tl.fromTo("#bx", { x: 760 }, { x: 0, duration: 0.55, ease: "power3.out" }, 0.05); tl.to("#bx", { x: -60, duration: 0.9, ease: "none" }, 0.6); tl.to("#bx", { x: -1500, duration: 0.45, ease: "power3.in" }, 1.5);
+K.streaks(tl, document.getElementById("l2"), { n: 60, t0: 0, t1: 1.95, y0: 520, y1: 1300, dir: 1, seed: 12 }); K.shake(tl, "#c9", 0.6, 1.6, 4, 2); K.tag(tl, "#t1", 0.32, -3, 1.75); K.tag(tl, "#t2", 0.98, 3, 1.75);
+tl.to("#nw", { x: -200, duration: 0.4, ease: "power3.in" }, 1.6); tl.to("#pa", { opacity: 0, duration: 0.15 }, 1.98); tl.set("#pa", { display: "none" }, 2.15);
+// panel B: London, sun already down
+tl.set("#bp", { opacity: 0 }, 0); tl.set("#bd", { opacity: 0 }, 0); tl.set("#ry", { opacity: 0 }, 0); tl.set("#cl", { y: 900 }, 0); tl.set(cam, K.cam(540, 960, 1), 0);
+tl.set("#sun", { y: 160 }, 0); tl.set("#gl", { y: 250, opacity: 0.75 }, 0); tl.to("#sun", { y: 560, duration: 1.5, ease: "power1.in" }, 2.1); tl.to("#gl", { opacity: 0, y: 500, duration: 1.4, ease: "power1.in" }, 2.3);
+K.tag(tl, "#t3", 2.85, -3, 4.3); K.tag(tl, "#t4", 3.35, 2, 4.3);
+tl.set("#cw", { x: 900, y: 520, rotation: 12, scale: 0.62 }, 0); tl.to("#cw", { x: 60, y: 60, rotation: 9, scale: 0.8, duration: 1.5, ease: "power2.out" }, 2.55); tl.to("#cw", { x: 60, y: -20, rotation: 0, scale: 0.92, duration: 0.8, ease: "power2.inOut" }, 4.1);
+tl.to("#ct", { x: 1900, duration: 1.1, ease: "power2.in" }, 4.1); tl.to("#cl", { y: 0, duration: 0.8, ease: "power2.out" }, 4.45); tl.fromTo("#cl", { x: -260 }, { x: 160, duration: 3.6, ease: "none" }, 4.4);
+K.streaks(tl, document.getElementById("ln"), { n: 40, t0: 4.3, t1: 7.8, y0: 480, y1: 1080, dir: 1, seed: 14 });
+// and the sun climbs back
+tl.set("#sun", { y: 560 }, 4.4); tl.to("#sun", { y: 0, duration: 1.35, ease: "power2.out" }, 5.0); tl.to("#gl", { y: 0, opacity: 1, duration: 1.2 }, 5.0); tl.to("#bp", { opacity: 1, duration: 0.6 }, 5.0); tl.to("#bd", { opacity: 1, duration: 0.7 }, 5.5); tl.to("#sun", { rotation: -60, duration: 3, ease: "none" }, 5.0);
+tl.to("#cw", { x: 200, y: -70, scale: 0.7, duration: 1.2, ease: "power2.inOut" }, 5.0);
+K.tag(tl, "#t5", 5.7, -3); K.tag(tl, "#t6", 6.85, 2); tl.set("#ry", { opacity: 1 }, 7.05); tl.fromTo("#rg", { scale: 0.7, svgOrigin: "280 900" }, { scale: 1, duration: 0.3, ease: "back.out(3)" }, 7.05); tl.to("#rg", { rotation: 14, svgOrigin: "280 900", duration: 0.7 }, 7.3);
+tl.to(cam, Object.assign(K.cam(500, 930, 1.1), { duration: 2.6, ease: "sine.inOut" }), 5.0); tl.to(cam, { y: "+=1700", duration: 0.28, ease: "power3.in" }, 7.72); K.blurOut(tl, cam, 7.72, 0.28);

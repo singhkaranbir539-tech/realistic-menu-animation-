@@ -1,0 +1,44 @@
+@font-face { font-family: "Bowlby"; src: url(bowlby-one-latin-400-normal.woff2) format("woff2"); }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1920px; overflow: hidden; background: #1d1670; }
+#root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: #1d1670; }
+.frame { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; overflow: hidden; }
+#cam { position: absolute; left: 0; top: 0; transform-origin: 0 0; will-change: transform, filter; }
+.grade { position: absolute; inset: 0; filter: saturate(1.18) contrast(1.07) brightness(1.02); }
+.pin { position: absolute; transform-origin: 50% 50%; }
+.pin > img, .pin > .boil { display: block; width: 100%; height: 100%; }
+.boil { position: relative; }
+.boil > img { display: block; width: 100%; height: 100%; }
+.shadow { filter: drop-shadow(10px 16px 10px rgba(20, 6, 50, 0.45)); }
+.shadow-lg { filter: drop-shadow(18px 26px 18px rgba(20, 6, 50, 0.5)); }
+.tape { position: absolute; width: 150px; height: 46px; opacity: 0.95; }
+.bgpaper { position: absolute; object-fit: cover; }
+.overlay { position: absolute; left: 0; top: 0; width: 1080px; height: 1920px; pointer-events: none; }
+.grain { mix-blend-mode: overlay; opacity: 0; }
+.leak {
+  background:
+    radial-gradient(ellipse 70% 45% at 12% 6%, rgba(255, 200, 150, 0.34), rgba(255, 170, 90, 0) 70%),
+    radial-gradient(ellipse 50% 35% at 95% 92%, rgba(255, 120, 80, 0.28), rgba(255, 120, 80, 0) 70%);
+  mix-blend-mode: screen;
+}
+.vignette { background: radial-gradient(ellipse 85% 70% at 50% 45%, rgba(0, 0, 0, 0) 55%, rgba(18, 4, 50, 0.42) 100%); }
+svg.ink { position: absolute; overflow: visible; }
+svg.ink path, svg.ink ellipse, svg.ink circle { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.tm-wrap { position: absolute; overflow: hidden; height: 120px; transform-origin: 0 50%; }
+.tm-wrap > img { position: absolute; left: 0; top: 0; height: 120px; width: 3600px; }
+.pin > img.tape, img.tape { width: 150px; height: 46px; }
+.tmv-wrap { position: absolute; overflow: hidden; width: 120px; }
+.tmv-wrap > img { position: absolute; left: 0; bottom: 0; width: 120px; height: 3600px; }
+.tmv-wrap, .tm-wrap { box-shadow: 8px 12px 14px rgba(20, 6, 50, 0.45); }
+/* --- speedometer film additions --- */
+.tag { position: absolute; font-family: "Bowlby", "Inter Black", sans-serif; font-weight: 400; white-space: nowrap; letter-spacing: -0.01em; color: #fff6e0; background: #ff3f66; padding: .16em .3em .18em; font-size: 56px; line-height: 1; box-shadow: 9px 11px 0 rgba(20, 14, 40, 0.5); transform-origin: 50% 50%; }
+.tag.navy { background: #1d1670; } .tag.cream { background: #fff3d6; color: #1d1670; } .tag.sun { background: #ffb62a; color: #1d1670; }
+#hud { position: absolute; left: 240px; top: 130px; width: 600px; height: 420px; transform-origin: 50% 40%; }
+#hud .dial { position: absolute; left: 75px; top: 0; width: 450px; height: 252px; filter: drop-shadow(8px 12px 8px rgba(20, 10, 30, 0.45)); }
+#hud .needle { position: absolute; left: 292px; top: 50px; width: 16px; height: 176px; transform-origin: 8px 176px; background: #f4513d; clip-path: polygon(50% 0, 100% 100%, 0 100%); }
+#hud .hub { position: absolute; left: 276px; top: 202px; width: 48px; height: 48px; border-radius: 50%; background: #141d57; border: 7px solid #fbf1d9; }
+#hud .strip { position: absolute; left: 0; top: 240px; width: 600px; height: 128px; background: #141d57; border: 9px solid #fbf1d9; box-shadow: 10px 13px 0 rgba(20, 14, 40, 0.45); display: flex; align-items: center; justify-content: center; gap: 16px; color: #ffc62e; font-family: Inter, sans-serif; font-weight: 900; }
+#hud .num { font-size: 88px; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; line-height: 1; } #hud .unit { font-size: 42px; color: #fff6e0; padding-top: 24px; }
+#hud .sub { left: 50%; top: 378px; }
+.streak { position: absolute; height: 9px; border-radius: 9px; }
+.sign { position:absolute; width:380px; padding:26px 10px 30px; text-align:center; font-family:"Bowlby"; background:#fff3d6; color:#1d1670; border:12px solid #1d1670; outline:9px solid #fff3d6; border-radius:22px; line-height:1; } .sign small { display:block; font-size:32px; margin-bottom:12px; color:#ff3f66; } .sign b { font-weight:400; font-size:92px; }
